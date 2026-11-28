@@ -80,7 +80,7 @@ if(node._type === 'projects_snippet'){
 }
 
 
-{node._type === 'images' && (<div>
+{node._type === "images" && (<div>
     <!---Manage Images -->
     {
         node._type === "images" && node?.isFull && (
@@ -163,6 +163,91 @@ if(node._type === 'projects_snippet'){
     
     </div>)}
 
+{node._type === "doubleimage" && node.image_one?.asset?._ref && node.image_two?.asset?._ref && (
+    <div>
+        <DoublePicture
+            pictureLeft={{
+                url: node.image_one.asset._ref,
+                widthDesktop: 500,
+                heightDesktop: 700,
+                heightMobile: 900,
+                widthMobile: 600,
+                crop: null,
+                alt: node.alt_one || "Portfolio project image",
+                posterDesktop: null,
+                posterMobile: null,
+                lazy: true,
+                images: null,
+            }}
+            pictureRight={{
+                url: node.image_two.asset._ref,
+                widthDesktop: 500,
+                heightDesktop: 700,
+                heightMobile: 900,
+                widthMobile: 600,
+                crop: null,
+                alt: node.alt_two || "Portfolio project image",
+                posterDesktop: null,
+                posterMobile: null,
+                lazy: true,
+                images: null,
+            }}
+            up={node.side === true ? "right" : "left"}
+            client:load
+        />
+    </div>
+)}
+
+{node._type === "oneimage" && node.image?.asset?._ref && (
+    <div>
+        <BasicPicture
+            url={node.image.asset._ref}
+            widthDesktop={1440}
+            heightDesktop={810}
+            heightMobile={900}
+            widthMobile={600}
+            crop={null}
+            alt={node.alt || "Portfolio project image"}
+            posterDesktop={null}
+            posterMobile={null}
+            lazy={true}
+            images={null}
+            client:load
+        />
+    </div>
+)}
+
+{node._type === "fullscreenimage" && node.image?.asset?._ref && (
+    <div>
+        <FullPicture
+            url={node.image.asset._ref}
+            widthDesktop={1920}
+            heightDesktop={1080}
+            heightMobile={900}
+            widthMobile={600}
+            crop={null}
+            alt={node.alt || "Portfolio project image"}
+            posterDesktop={null}
+            posterMobile={null}
+            lazy={true}
+            images={null}
+            client:load
+        />
+    </div>
+)}
+
+{(node._type === "doubleimage" || node._type === "oneimage" || node._type === "fullscreenimage") && (
+    !(node._type === "doubleimage"
+        ? (node.image_one?.asset?._ref && node.image_two?.asset?._ref)
+        : node.image?.asset?._ref) && (
+        <div class="legacy-slice-missing" data-legacy-type={node._type}>
+            <p>Image missing (asset deleted from Sanity)</p>
+            {node.alt && <p>{node.alt}</p>}
+            {node.alt_one && <p>{node.alt_one}</p>}
+        </div>
+    )
+)}
+
 {(node._type === "video" || node._type === "videos") && (
     <div>
         <BasicVideo
@@ -200,6 +285,18 @@ if(node._type === 'projects_snippet'){
         grid-column: 1/16;
         @include mq(tablet, max){
             grid-column: 1/9;
+        }
+    }
+    .legacy-slice-missing {
+        grid-column: 1/16;
+        padding: 64px 32px;
+        background: #f3f3f3;
+        border: 1px dashed #bbb;
+        text-align: center;
+        color: #666;
+        @include mq(tablet, max){
+            grid-column: 1/9;
+            padding: 32px 16px;
         }
     }
 </style>

@@ -97,14 +97,18 @@ const { type, title, subTitle, content, cover, comitments } = Astro.props;
     />
 </div>
 
-<div data-hero-project-image>
-    <Section
-        type="commitments"
-        title={comitments.title}
-        description={comitments.description}
-        deliverables={comitments.deliverables}
-    />
-</div>
+{
+    comitments && (
+        <div data-hero-project-image>
+            <Section
+                type="commitments"
+                title={comitments.title}
+                description={comitments.description}
+                deliverables={comitments.deliverables}
+            />
+        </div>
+    )
+}
 {
     content && (
         <section class="do_landing_content">
