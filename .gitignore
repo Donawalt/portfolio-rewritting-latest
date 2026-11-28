@@ -23,6 +23,7 @@ pnpm-debug.log*
 
 # local tooling
 .convert-jpg-webp.py
+.wrangler/
 
 # Local Netlify folder
 .netlify
@@ -30,9 +31,11 @@ pnpm-debug.log*
 .opencode/*
 # video migration working files
 .video-migration/
+
 .serena
 
 AGENTS.md
 CLOUDFLARE-MIGRATION-PLAN.md
 
 .dev.vars
+.wrangler
