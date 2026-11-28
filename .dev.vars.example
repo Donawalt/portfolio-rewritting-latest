@@ -1,0 +1,17 @@
+# Copy to .dev.vars (gitignored) for local testing with `wrangler pages dev`.
+# The same names go into the Cloudflare Pages project settings (Environment → Production).
+
+# Required — dedicated Sanity token with write access to the production dataset
+SANITY_WRITE_TOKEN=
+
+# Sanity project config (falls back to the PUBLIC_* build vars if unset)
+SANITY_PROJECT_ID=6mijc31d
+SANITY_DATASET=production
+SANITY_API_VERSION=2024-01-01
+
+# Optional — bot check (Turnstile). When unset, the function skips verification with a warning.
+# Create the widget at https://dash.cloudflare.com/→Turnstile
+TURNSTILE_SECRET_KEY=
+
+# Optional — public site key, used by the form (put in .env for local builds too)
+# PUBLIC_TURNSTILE_SITE_KEY=

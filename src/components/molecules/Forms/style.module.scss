@@ -29,6 +29,11 @@
             border: 1px solid rgb(0, 255, 26);
             background: #1a3916;
         }
+        &[data-type="info"] {
+            border-radius: 6px;
+            border: 1px solid #fc0;
+            background: #39321a;
+        }
         p:nth-child(1) {
             margin: 0px;
         }
@@ -45,6 +50,9 @@
                 opacity: 1;
             }
         }
+    }
+    .turnstile {
+        margin-top: 1rem;
     }
 }
 .nameRow {
