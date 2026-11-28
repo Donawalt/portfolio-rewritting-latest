@@ -146,14 +146,15 @@ const coverImageUrl: string | null = article?.seoImageUrl ?? null;
             heightDesktop={120}
             widthMobile={56}
             heightMobile={56}
+    
           />
         </div>
 
         <p>{article.author.name}</p>
       </div>
     </Heading>
-
-    {coverImageUrl && (
+    <div class="do-cover-image_wrapper">
+          {coverImageUrl && (
       <figure class="do-cover-image">
         <Picture
           client:load
@@ -163,9 +164,12 @@ const coverImageUrl: string | null = article?.seoImageUrl ?? null;
           heightDesktop={630}
           widthMobile={640}
           heightMobile={336}
+                  lazy={true}
         />
       </figure>
     )}
+    </div>
+
 
     <div class="do-content">
       <PortableText value={article?.content} />
@@ -180,7 +184,7 @@ const coverImageUrl: string | null = article?.seoImageUrl ?? null;
       </span>
       <h4>{nextArticle.title}</h4>
       {nextArticle.category && (
-        <span class="do-next-category">{nextArticle.category}</span>
+        <span class="do-category-tag">{nextArticle.category}</span>
       )}
     </a>
   </Layout>
@@ -259,9 +263,15 @@ const coverImageUrl: string | null = article?.seoImageUrl ?? null;
 
   .do-cover-image {
     max-width: 1000px;
-    margin: 0 auto 3rem;
-    padding: 0 16px;
-
+    margin: 0 16px 3rem;
+    //padding: 0 16px;
+    overflow: hidden;
+    width: calc(100% - 32px);
+    &_wrapper{
+      display: flex;
+      justify-content: center; 
+      align-items: center;
+    }
     @include interpolate(
       margin-bottom,
       map-get($breakpoints, "tablet"),
@@ -354,6 +364,7 @@ const coverImageUrl: string | null = article?.seoImageUrl ?? null;
       line-height: 1.5;
       margin-top: 2.4rem;
       margin-bottom: 0.75rem;
+      text-align: left;
       font-family: "Jost*";
     }
 

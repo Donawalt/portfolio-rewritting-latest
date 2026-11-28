@@ -41,7 +41,7 @@ const baseMenu = {
       name: 'Portfolio',
       subField: [
         {
-          name: "Visual Identity Design",
+          name: "Design, brand & interfaces",
           link: "/projects/design/"
         },
         {
@@ -60,20 +60,20 @@ const baseMenu = {
 
 const mobileMenu = [
   {
-    name: 'Prices',
+    name: 'Portfolio',
     subField: [
       {
-        name: "Visual Identity Design",
-        link: '/independent-designer/'
-      },
-      {
-        name: "Web Development",
-        link: '/independent-developer/'
-      },
-      {
-        name: "Photography",
-        link: '/independent-photographer/'
-      }
+          name: "Design, brand & interfaces",
+          link: "/projects/design/"
+        },
+        {
+          name: "Web/Product Development",
+          link: "/projects/development/"
+        },
+        {
+          name: "Photography",
+          link: "/projects/photography/"
+        }
     ]
   },
   {
@@ -81,7 +81,7 @@ const mobileMenu = [
     subField: [
       // projects , blog , about 
       {
-        name: "Projects",
+        name: "All Projects",
         link: "/projects/"
       },
       {
@@ -91,6 +91,9 @@ const mobileMenu = [
       {
         name: "About",
         link: "/about"
+      }, 
+      {name: "Prices", 
+        link: "/overflow-design-build-partner/"
       }
     ]
   },

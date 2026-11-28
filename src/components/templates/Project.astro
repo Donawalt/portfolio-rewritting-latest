@@ -203,14 +203,30 @@ let baseUrl = (() => {
         & > div {
             grid-column: 2 /5;
         }
-        ul {
-            grid-column: 7/ 9;
-            margin: -4px;
-            & > li {
-                display: block;
-                margin: 8px;
-            }
-        }
+ul {
+  grid-column: 7 / 9;
+  margin: -4px;
+
+  @include mq(tablet, max) {
+    padding-inline: 16px;
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+  }
+
+  & > li {
+    display: block;
+    width: max-content;
+    margin: 4px;
+
+    @include mq(tablet, max) {
+      margin: 0;
+    }
+  }
+}
         @include mq(tablet, max) {
             @include grid(2, 8px, 16px);
             p,

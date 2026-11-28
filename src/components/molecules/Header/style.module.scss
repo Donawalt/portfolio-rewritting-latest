@@ -277,8 +277,6 @@
             color: #222;
             position: relative; 
             z-index: 1001;
-
-
         }
 
         &>div {
@@ -304,10 +302,12 @@
             }
             transform-origin: bottom;
             height: max-content;
+                max-height: calc(100vh - 4rem);
             width: 100%;
             margin-top: auto;
             display: flex;
-            padding: 10px 10px 64px 10px;
+            overflow: auto;
+            padding: 160px 10px 64px 10px;
             flex-direction: column;
             justify-content: center;
             align-items: flex-start;
@@ -317,7 +317,7 @@
             border-radius: 8px;
             background: #DCDCDC;
 
-            margin-bottom: -28px;
+            margin-bottom: -37px;
             ul, li{
                 list-style: none;
                 width: max-content;
@@ -349,7 +349,9 @@
             }
 
             .do_submenu[data-open='false'] {
-                display: none;
+                 display: flex;
+                flex-direction: column;
+                gap: 8px;
             }
 
             .do_submenu[data-open='true'] {
