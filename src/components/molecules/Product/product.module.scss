@@ -14,15 +14,60 @@
     }
 
     .do_prices {
-        p:nth-child(1) {
+        .do_price_main {
             font-size: 40px;
             font-weight: 400;
             font-style: normal;
             line-height: normal;
         }
 
-        p:nth-child(2) {
+        .do_price_approx {
             font-size: 24px;
+            opacity: 0.7;
+        }
+
+        .do_timeline {
+            margin-top: 8px;
+            font-size: 14px;
+            opacity: 0.6;
+        }
+    }
+
+    .do_who {
+        margin-top: 8px;
+        font-size: 15px;
+        line-height: 1.5;
+        opacity: 0.7;
+        max-width: 42ch;
+    }
+
+    .do_exclusions {
+        margin-top: auto;
+        padding-top: 16px;
+
+        .do_exclusions_title {
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            opacity: 0.5;
+        }
+
+        ul {
+            margin-top: 8px;
+            margin-bottom: 0;
+
+            li {
+                display: flex;
+                align-items: flex-start;
+                gap: 8px;
+                font-size: 14px;
+                opacity: 0.6;
+
+                &::before {
+                    content: "—";
+                    flex-shrink: 0;
+                }
+            }
         }
     }
 

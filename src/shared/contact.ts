@@ -8,6 +8,7 @@
 export const PERSON_TYPES = ['Individual', 'Agency', 'Startup'] as const
 
 export const BUDGET_RANGES = [
+  'Under $5,000',
   '$5,000 – $10,000',
   '$10,000 – $25,000',
   '$25,000+',
