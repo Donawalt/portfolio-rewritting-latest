@@ -1,0 +1,2551 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="/favicon.png"><link rel="sitemap" href="/sitemap-index.xml"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2"><meta name="generator" content="Astro v5.16.6"><meta name="description" content="Overflow design and frontend build partner for agencies and startups. Premium websites, product UI, and interactive experiences, delivered end to end."><meta name="keywords" content="Design engineering partner, Design engineer Lyon, Design engineering partner France"><title>Overflow Design &amp; Build Partner for Agencies &amp; Startups | Donaël Walter — Design Engineer</title><link rel="canonical" href="https://www.donaelwalter.com/overflow-design-build-partner/"><meta property="og:url" content="https://www.donaelwalter.com/overflow-design-build-partner/"><link rel="llms-txt" href="https://www.donaelwalter.com/llms.txt"><link rel="llms-full-txt" href="https://www.donaelwalter.com/llms-full.txt"><link rel="alternate" type="text/markdown" href="https://www.donaelwalter.com/overflow-design-build-partner/index.md"><link rel="describedby" href="https://www.donaelwalter.com/llms.txt"><!-- Open Graph --><meta property="og:locale" content="en_US"><meta property="og:title" content="Overflow Design &#38; Build Partner for Agencies &#38; Startups | Donaël Walter — Design Engineer"><meta property="og:description" content="Overflow design and frontend build partner for agencies and startups. Premium websites, product UI, and interactive experiences, delivered end to end."><meta property="og:image" content="https://cdn.sanity.io/images/6mijc31d/production/c400598ee4c0ad7ff70bb61d358f433a15fa7984-1800x1013.jpg?fm=jpg&q=75&fit=max"><meta property="og:type" content="website"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Overflow Design &#38; Build Partner for Agencies &#38; Startups | Donaël Walter — Design Engineer"><meta name="twitter:description" content="Overflow design and frontend build partner for agencies and startups. Premium websites, product UI, and interactive experiences, delivered end to end."><meta name="twitter:image" content="https://cdn.sanity.io/images/6mijc31d/production/c400598ee4c0ad7ff70bb61d358f433a15fa7984-1800x1013.jpg?fm=jpg&q=75&fit=max"><style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/assets/styles/reset.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* RESETS FOR ALL THE SITE
+**/
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+
+html, body, div, span, object, iframe, figure, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, code, em, img, small, strike, strong, sub, sup, tt, b, u, i, ol, ul, li, fieldset, form, label, table, caption, tbody, tfoot, thead, tr, th, td, main, canvas, embed, footer, header, nav, section, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  text-size-adjust: none;
+}
+
+footer, header, nav, section, main {
+  display: block;
+}
+
+body {
+  line-height: 1;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after, q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+input {
+  -webkit-appearance: none;
+  border-radius: 0;
+}
+
+picture {
+  display: block;
+  position: relative;
+}
+picture .picture-blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/assets/styles/global.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* FONTS FOR ALL THE SITE
+* Optimized for Chromium rendering
+**/
+@font-face {
+  font-family: "scilla_narrowregular_italic";
+  src: url("/fonts/scillanarrow-regularitalic-webfont.woff2") format("woff2"), url("/fonts/scillanarrow-regularitalic-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+@font-face {
+  font-family: "scillaregular_italic";
+  src: url("/fonts/scilla-regularitalic-webfont.woff2") format("woff2"), url("/fonts/scilla-regularitalic-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+@font-face {
+  font-family: "scillaregular";
+  src: url("/fonts/scilla-regular-webfont.woff2") format("woff2"), url("/fonts/scilla-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+@font-face {
+  font-family: "scilla_narrowregular";
+  src: url("/fonts/scillanarrow-regular-webfont.woff2") format("woff2"), url("/fonts/scillanarrow-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+@font-face {
+  font-family: "Jost*";
+  src: url("/fonts/Jost-Medium.woff2") format("woff2"), url("/fonts/Jost-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+@font-face {
+  font-family: "Jost*";
+  src: url("/fonts/Jost-Light.woff2") format("woff2"), url("/fonts/Jost-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+@font-face {
+  font-family: "Jost*";
+  src: url("/fonts/Jost-Thin.woff2") format("woff2"), url("/fonts/Jost-Thin.woff") format("woff");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  /* Chromium rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+body,
+html {
+  background-color: #060606;
+  color: #FFFFFF;
+  font-family: "Jost*";
+  /* Chromium font rendering optimizations */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern" 1;
+  font-kerning: normal;
+  /* Fix specific letter rendering (ligatures can cause thick strokes) */
+  font-variant-ligatures: none;
+  -webkit-font-variant-ligatures: none;
+}
+
+html.lenis, html.lenis body {
+  min-height: 100vh;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+body {
+  padding-top: 81px;
+}
+body {
+  padding-top: 32px;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-top: calc(7.2916666667vw - 24px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  body {
+    padding-top: 81px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  body {
+    padding-top: 32px;
+  }
+}
+
+h1,
+.do-text-xxxl {
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 120px;
+  line-height: 1.2;
+  font-variant-ligatures: common-ligatures;
+  font-family: "scillaregular", "Times New Roman", Times, serif;
+}
+@media only screen and (max-width: 767px) {
+  h1,
+  .do-text-xxxl {
+    font-size: 36px;
+  }
+}
+h1,
+.do-text-xxxl {
+  font-size: 36px;
+}
+@media screen and (min-width: 768px) {
+  h1,
+  .do-text-xxxl {
+    font-size: calc(12.5vw - 60px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  h1,
+  .do-text-xxxl {
+    font-size: 120px;
+  }
+}
+
+h2,
+.do-text-xxl {
+  font-family: "Scilla";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 90px;
+  line-height: 97%;
+  font-variant-ligatures: common-ligatures;
+  font-family: "scillaregular", "Times New Roman", Times, serif;
+}
+@media only screen and (max-width: 767px) {
+  h2,
+  .do-text-xxl {
+    font-size: 30px;
+  }
+}
+h2,
+.do-text-xxl {
+  font-size: 30px;
+}
+@media screen and (min-width: 768px) {
+  h2,
+  .do-text-xxl {
+    font-size: calc(8.9285714286vw - 38.5714285714px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  h2,
+  .do-text-xxl {
+    font-size: 90px;
+  }
+}
+
+h3,
+.do-text-xl {
+  font-family: "Scilla";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 97%;
+}
+@media only screen and (max-width: 767px) {
+  h3,
+  .do-text-xl {
+    font-size: 25px;
+  }
+}
+h3,
+.do-text-xl {
+  font-size: 25px;
+}
+@media screen and (min-width: 768px) {
+  h3,
+  .do-text-xl {
+    font-size: calc(5.2083333333vw - 15px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  h3,
+  .do-text-xl {
+    font-size: 60px;
+  }
+}
+
+h4,
+.do-text-l {
+  font-family: "Scilla";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 45px;
+  text-align: center;
+  font-feature-settings: "ordn" on;
+  font-family: "scillaregular", "Times New Roman", Times, serif;
+}
+@media only screen and (max-width: 767px) {
+  h4,
+  .do-text-l {
+    font-size: 18px;
+    line-height: normal;
+  }
+}
+h4,
+.do-text-l {
+  font-size: 16px;
+}
+@media screen and (min-width: 768px) {
+  h4,
+  .do-text-l {
+    font-size: calc(4.3154761905vw - 17.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  h4,
+  .do-text-l {
+    font-size: 45px;
+  }
+}
+
+h5,
+h6,
+p,
+a, button,
+.do-text-default {
+  font-style: normal;
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 1.6;
+}
+@media only screen and (max-width: 767px) {
+  h5,
+  h6,
+  p,
+  a, button,
+  .do-text-default {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+h5,
+h6,
+p,
+a, button,
+.do-text-default {
+  font-size: 14px;
+}
+@media screen and (min-width: 768px) {
+  h5,
+  h6,
+  p,
+  a, button,
+  .do-text-default {
+    font-size: calc(1.1904761905vw + 4.8571428571px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  h5,
+  h6,
+  p,
+  a, button,
+  .do-text-default {
+    font-size: 22px;
+  }
+}
+
+.do-text-s {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 97%;
+}
+@media only screen and (max-width: 767px) {
+  .do-text-s {
+    font-size: 12px;
+  }
+}
+.do-text-s {
+  font-size: 12px;
+}
+@media screen and (min-width: 768px) {
+  .do-text-s {
+    font-size: calc(0.8928571429vw + 5.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  .do-text-s {
+    font-size: 18px;
+  }
+}
+
+.do-text-xs {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 97%;
+}
+@media only screen and (max-width: 767px) {
+  .do-text-xs {
+    font-size: 10px;
+  }
+}
+.do-text-xs {
+  font-size: 10px;
+}
+@media screen and (min-width: 768px) {
+  .do-text-xs {
+    font-size: calc(0.8928571429vw + 3.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  .do-text-xs {
+    font-size: 16px;
+  }
+}
+
+.do-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.do-left {
+  display: flex;
+  justify-content: center;
+  align-items: left;
+}
+
+.do-right {
+  display: flex;
+  justify-content: center;
+  align-items: right;
+}
+
+/* styles.css */
+.page-enter {
+  opacity: 0;
+}
+
+.page-enter-active {
+  opacity: 1;
+  transition: opacity 300ms;
+}
+
+.page-exit {
+  opacity: 1;
+}
+
+.page-exit-active {
+  opacity: 0;
+  transition: opacity 300ms;
+}
+
+.do-sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/atoms/NoiseCanvas/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._noise_1sdv1_9 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: 0.08;
+  z-index: 100;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/molecules/Header/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+@supports not (selector(:@starting-style)) {
+  @keyframes _starting-fade_1v645_1 {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+  }
+  @keyframes _starting-scale_1v645_1 {
+    from {
+      transform: scale(0);
+      transform-origin: bottom;
+    }
+  }
+  ._do_mobile_menu_open_1v645_30 > div {
+    animation: _starting-scale_1v645_1 600ms;
+  }
+  ._do_mobile_menu_open_1v645_30 > div > * {
+    animation: _starting-fade_1v645_1 600ms;
+  }
+}
+._do_header_1v645_37 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  align-items: center;
+  padding-left: 32px;
+  padding-right: 32px;
+  z-index: 1500;
+  transition: 300ms background-color;
+}
+._do_header_1v645_37 a {
+  justify-self: center;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  transition: 300ms;
+}
+._do_header_1v645_37 a:hover {
+  color: cornflowerblue;
+  filter: url("#filter-2");
+}
+._do_header_1v645_37 ul:nth-child(3) {
+  justify-self: flex-end;
+}
+._do_header_1v645_37::before {
+  content: " ";
+  display: block;
+  width: 100%;
+  height: 0%;
+  position: absolute;
+  top: 0;
+  transition: 300ms;
+  background-color: #060606;
+  z-index: -1;
+}
+._do_header_1v645_37:hover::before {
+  height: 100%;
+}
+._do_header_1v645_37 > ul {
+  display: flex;
+  gap: 8px;
+}
+._do_header_1v645_37 > ul > li {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+._do_header_1v645_37 > ul li {
+  position: relative;
+}
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89 {
+  display: flex;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  width: fit-content;
+  position: absolute;
+  top: 0px;
+  transform: translateY(54px) translateX(-50%);
+  transition: transform 100ms ease-in, opacity 100ms ease-out;
+  padding: 8px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 5px;
+  background: #222;
+  left: 50%;
+}
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89 > li {
+  display: inline-flex;
+  justify-content: center;
+  padding: 3px;
+  color: white;
+  width: 100%;
+  transition: 200ms;
+}
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89 > li a {
+  transition: 200ms;
+}
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89 > li:hover {
+  background: #D4D4D4;
+  border-radius: 3px;
+  transition: 300ms;
+}
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89 > li > a {
+  text-align: center;
+  display: inline-block;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+}
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89 > li > a:hover {
+  color: #000;
+  transition: 300ms;
+  filter: none;
+}
+._do_header_1v645_37 > ul li button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: 300ms;
+}
+._do_header_1v645_37 > ul li button svg {
+  transform: rotate(0deg);
+  transition: 300ms;
+}
+._do_header_1v645_37 > ul li button:focus-visible,
+._do_header_1v645_37 > ul li a:focus-visible {
+  outline: 2px solid cornflowerblue;
+  outline-offset: 2px;
+}
+._do_header_1v645_37 > ul li:hover button {
+  color: cornflowerblue;
+  cursor: pointer;
+}
+._do_header_1v645_37 > ul li:hover button svg {
+  transform: rotate(180deg);
+}
+._do_header_1v645_37 > ul li:hover button svg path {
+  fill: cornflowerblue;
+}
+._do_header_1v645_37 > ul li:hover > ._do_submenu_1v645_89,
+._do_header_1v645_37 > ul li ._do_submenu_1v645_89[data-open=true] {
+  transition: transform 200ms ease-in, opacity 300ms ease-out;
+  transform: translateY(62px) translateX(-50%);
+  visibility: visible;
+  opacity: 1;
+  pointer-events: all;
+}
+@media only screen and (max-width: 767px) {
+  ._do_header_1v645_37 {
+    padding-left: 16px;
+    padding-right: 16px;
+    background-color: #060606;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  ._do_header_1v645_37 > ul {
+    display: none;
+  }
+  ._do_header_1v645_37 {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+}
+
+._do_mobile_menu_1v645_30 {
+  z-index: 1000;
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  padding-bottom: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex-direction: column;
+}
+@media only screen and (min-width: 768px) {
+  ._do_mobile_menu_1v645_30 {
+    display: none;
+  }
+}
+._do_mobile_menu_1v645_30 button {
+  display: inline-flex;
+  padding: 6px;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 20px;
+  background: #2E2E2E;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  /* 13.58px */
+  text-transform: uppercase;
+  border: none;
+}
+._do_mobile_menu_open_1v645_30 {
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding-left: 16px;
+  padding-right: 16px;
+}
+._do_mobile_menu_open_1v645_30 button {
+  background: #DCDCDC;
+  color: #222;
+  position: relative;
+  z-index: 1001;
+}
+@starting-style {
+  ._do_mobile_menu_open_1v645_30 > div {
+    transform: scale(0);
+    transform-origin: bottom;
+    overflow: hidden;
+  }
+}
+._do_mobile_menu_open_1v645_30 > div {
+  transition: 600ms;
+}
+@starting-style {
+  ._do_mobile_menu_open_1v645_30 > div > * {
+    transform: translateY(-10px);
+    transition: 600ms;
+    opacity: 0;
+  }
+}
+._do_mobile_menu_open_1v645_30 > div > * {
+  opacity: 1;
+  transition: 600ms;
+  transition-delay: 300ms;
+}
+._do_mobile_menu_open_1v645_30 > div {
+  transform-origin: bottom;
+  height: max-content;
+  max-height: calc(100vh - 4rem);
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  overflow: auto;
+  padding: 160px 10px 64px 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  border-radius: 8px;
+  background: #DCDCDC;
+  margin-bottom: -37px;
+}
+._do_mobile_menu_open_1v645_30 > div ul, ._do_mobile_menu_open_1v645_30 > div li {
+  list-style: none;
+  width: max-content;
+  margin-bottom: 8px;
+}
+._do_mobile_menu_open_1v645_30 > div li > button {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #202020;
+  border-radius: 0;
+  padding: 0 0 8px 0;
+  margin: 0 0 8px 0;
+  color: #7B7B7B;
+  display: inline-block;
+  text-align: center;
+  font-family: inherit;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 97%;
+  /* 13.58px */
+  text-transform: capitalize;
+}
+._do_mobile_menu_open_1v645_30 > div li > button svg {
+  display: none;
+}
+._do_mobile_menu_open_1v645_30 > div ._do_submenu_1v645_89[data-open=false] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+._do_mobile_menu_open_1v645_30 > div ._do_submenu_1v645_89[data-open=true] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+._do_mobile_menu_open_1v645_30 > div a {
+  color: #202020;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 97%;
+  /* 13.58px */
+  text-transform: capitalize;
+  text-decoration: none;
+  margin-bottom: 8px;
+  width: max-content;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/atoms/Logo/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._doLogo_header_2bnmh_9 {
+  font-family: "Scilla";
+  text-transform: uppercase;
+  color: inherit;
+  text-decoration: none;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/molecules/Footer/style.module.scss">@charset "UTF-8";
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/*
+ * Footer — from the "Footer G IMP" design (Doop: canvas 5_zRa5FVz9).
+ * Tokens: ground #060606 / text #FFFFFF (variables.scss), hairline rgba(255,255,255,.1),
+ * accent cornflowerblue (same value the previous footer used on hover).
+ */
+._do_footer_17jvm_23 {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 64px 32px 0;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 {
+    padding: 48px 20px 0;
+  }
+}
+._do_footer_17jvm_23 a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 300ms;
+}
+._do_footer_17jvm_23 a:hover {
+  color: cornflowerblue;
+  text-decoration: underline;
+}
+._do_footer_17jvm_23 ._eyebrow_17jvm_41 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._eyebrow_17jvm_41 {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+}
+._do_footer_17jvm_23 ._display_17jvm_55 {
+  margin: 0;
+  font-family: "scillaregular", "Times New Roman", serif;
+  text-transform: uppercase;
+}
+._do_footer_17jvm_23 ._display_17jvm_55 {
+  font-size: 44px;
+}
+@media screen and (min-width: 768px) {
+  ._do_footer_17jvm_23 ._display_17jvm_55 {
+    font-size: calc(4.1666666667vw + 12px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._do_footer_17jvm_23 ._display_17jvm_55 {
+    font-size: 72px;
+  }
+}
+._do_footer_17jvm_23 ._display_17jvm_55 {
+  line-height: 98%;
+  letter-spacing: 2px;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._display_17jvm_55 {
+    line-height: 102%;
+    letter-spacing: 1px;
+  }
+}
+._do_footer_17jvm_23 ._muted_17jvm_83 {
+  color: rgba(255, 255, 255, 0.4);
+  font-weight: 300;
+}
+._do_footer_17jvm_23 ._star_17jvm_87 {
+  display: inline-block;
+  vertical-align: -0.08em;
+}
+._do_footer_17jvm_23 ._star_accent_17jvm_91 {
+  color: cornflowerblue;
+  width: 0.62em;
+  height: 0.62em;
+}
+._do_footer_17jvm_23 ._star_dim_17jvm_96 {
+  color: rgba(255, 255, 255, 0.4);
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 10px;
+}
+._do_footer_17jvm_23 ._hero_17jvm_102 {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  column-gap: 16px;
+  padding-left: 0px;
+  padding-right: 0px;
+  align-items: end;
+}
+._do_footer_17jvm_23 ._hero_l_17jvm_110 {
+  grid-column: 1/7;
+}
+._do_footer_17jvm_23 ._hero_l_17jvm_110 ._eyebrow_17jvm_41 {
+  margin-bottom: 20px;
+}
+._do_footer_17jvm_23 ._hero_r_17jvm_116 {
+  grid-column: 7/9;
+  padding-bottom: 6px;
+}
+._do_footer_17jvm_23 ._hero_r_17jvm_116 p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 160%;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._hero_17jvm_102 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    align-items: start;
+  }
+  ._do_footer_17jvm_23 ._hero_l_17jvm_110 ._eyebrow_17jvm_41 {
+    margin-bottom: 16px;
+  }
+  ._do_footer_17jvm_23 ._hero_r_17jvm_116 {
+    grid-column: 1/2;
+    padding-bottom: 0;
+  }
+  ._do_footer_17jvm_23 ._hero_r_17jvm_116 p {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+}
+._do_footer_17jvm_23 ._btn_accent_17jvm_146 {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 20px;
+  border-radius: 100px;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._btn_accent_17jvm_146 {
+    color: #FFFFFF;
+    margin-top: 24px;
+    width: 100%;
+    display: flex;
+    font-size: 17px;
+  }
+}
+._do_footer_17jvm_23 ._btn_accent_17jvm_146 a:hover {
+  color: white;
+  text-decoration: none;
+}
+._do_footer_17jvm_23 ._ruler_17jvm_165 {
+  height: 9px;
+  margin-top: 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._ruler_17jvm_165 {
+    margin-top: 36px;
+    background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.15) 0, rgba(255, 255, 255, 0.15) 1px, transparent 1px, transparent 32px);
+  }
+}
+._do_footer_17jvm_23 ._proof_17jvm_176 {
+  display: none;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._proof_17jvm_176 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  ._do_footer_17jvm_23 ._proof_17jvm_176 > div {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 300;
+  }
+  ._do_footer_17jvm_23 ._proof_17jvm_176 ._star_dim_17jvm_96 {
+    width: 12px;
+    height: 12px;
+    margin-right: 8px;
+  }
+}
+._do_footer_17jvm_23 ._cols_17jvm_199 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 32px 0 40px;
+}
+._do_footer_17jvm_23 ._cols_17jvm_199 ._eyebrow_17jvm_41 {
+  margin-bottom: 14px;
+}
+._do_footer_17jvm_23 ._cols_17jvm_199 a {
+  display: block;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 200%;
+}
+._do_footer_17jvm_23 ._cols_17jvm_199 p {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 200%;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._cols_17jvm_199 {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+    padding: 28px 0 36px;
+  }
+  ._do_footer_17jvm_23 ._cols_17jvm_199 ._eyebrow_17jvm_41 {
+    margin-bottom: 10px;
+  }
+  ._do_footer_17jvm_23 ._cols_17jvm_199 a {
+    font-size: 16px;
+    padding: 6px 0;
+  }
+  ._do_footer_17jvm_23 ._cols_17jvm_199 p {
+    font-size: 16px;
+    padding: 0;
+  }
+}
+._do_footer_17jvm_23 ._bottom_17jvm_238 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.4);
+}
+._do_footer_17jvm_23 ._bottom_17jvm_238 p, ._do_footer_17jvm_23 ._bottom_17jvm_238 a {
+  margin: 0;
+  font-size: 14px;
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._bottom_17jvm_238 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 18px 0 28px;
+    font-size: 13px;
+  }
+  ._do_footer_17jvm_23 ._bottom_17jvm_238 a {
+    color: #FFFFFF;
+    padding: 8px 0;
+  }
+}
+@media only screen and (max-width: 767px) {
+  ._do_footer_17jvm_23 ._display_17jvm_55 {
+    font-size: 38px;
+  }
+}
+@media only screen and (max-width: 767px) and (min-width: 320px) {
+  ._do_footer_17jvm_23 ._display_17jvm_55 {
+    font-size: calc(1.3392857143vw + 33.7142857143px);
+  }
+}
+@media only screen and (max-width: 767px) and (min-width: 768px) {
+  ._do_footer_17jvm_23 ._display_17jvm_55 {
+    font-size: 44px;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/atoms/Button/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_lopad_9 {
+  display: flex;
+  padding: 12px 32px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: transparent;
+  color: white;
+  font-family: "Jost*";
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+._root_lopad_9:hover {
+  background-color: cornflowerblue;
+  border-color: cornflowerblue;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(100, 149, 237, 0.3);
+  cursor: pointer;
+}
+._root_lopad_9:focus {
+  outline: 2px solid cornflowerblue;
+  outline-offset: 2px;
+}
+._root_lopad_9:active {
+  transform: translateY(0);
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/molecules/Heading/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_du2od_9 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+._root_du2od_9 {
+  margin-top: 100px;
+}
+@media screen and (min-width: 768px) {
+  ._root_du2od_9 {
+    margin-top: calc(11.9047619048vw + 8.5714285714px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_du2od_9 {
+    margin-top: 180px;
+  }
+}
+._root_du2od_9 {
+  margin-bottom: 64px;
+}
+@media screen and (min-width: 768px) {
+  ._root_du2od_9 {
+    margin-bottom: calc(8.3333333333vw + 0px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_du2od_9 {
+    margin-bottom: 120px;
+  }
+}
+._root_du2od_9 [data-slot=subtitle], ._root_du2od_9 svg {
+  margin: auto;
+  display: block;
+}
+._root_du2od_9 > *, ._root_du2od_9 > astro-slot > *, ._root_du2od_9 [data-astro-source-file] {
+  opacity: 0;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/atoms/Picture/picture.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+picture[data-scc-component=true] {
+  display: block;
+  position: relative;
+}
+picture[data-scc-component=true] img {
+  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+picture[data-scc-component=true][data-responsive=true] {
+  width: 100%;
+  height: 100%;
+}
+picture[data-scc-component=true][data-responsive=true] img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+picture[data-scc-component=true] .picture-blur {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  filter: url(#filter-3);
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Media/media.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._basic_picture_9un1q_17 {
+  width: 100vw;
+  padding: 90px 0px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  column-gap: 16px;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+._basic_picture_9un1q_17 picture {
+  grid-column: 2/8;
+  border-radius: 8px;
+  overflow: hidden;
+}
+._basic_picture_9un1q_17 picture img {
+  display: block;
+}
+._basic_picture_9un1q_17 > div,
+._basic_picture_9un1q_17 video {
+  grid-column: 2/8;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media only screen and (max-width: 767px) {
+  ._basic_picture_9un1q_17 {
+    padding: 30px 0px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  ._basic_picture_9un1q_17 picture {
+    grid-column: 1/3;
+    border-radius: 8px;
+  }
+  ._basic_picture_9un1q_17 > div,
+  ._basic_picture_9un1q_17 video {
+    grid-column: 1/3;
+    border-radius: 8px;
+  }
+}
+
+._hero_picture_9un1q_64 {
+  width: 100vw;
+  padding: 90px 0px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  column-gap: 16px;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+._hero_picture_9un1q_64 picture {
+  grid-column: 1/9;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  display: block;
+  height: 400PX;
+}
+._hero_picture_9un1q_64 picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+@media only screen and (max-width: 767px) {
+  ._hero_picture_9un1q_64 {
+    padding: 30px 0px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  ._hero_picture_9un1q_64 picture {
+    grid-column: 1/3;
+    height: 100px;
+    border-radius: 12px;
+  }
+}
+
+._full_picture_9un1q_102 {
+  width: 100vw;
+}
+._full_picture_9un1q_102 {
+  margin-top: 16px;
+}
+@media screen and (min-width: 768px) {
+  ._full_picture_9un1q_102 {
+    margin-top: calc(7.1428571429vw - 38.8571428571px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._full_picture_9un1q_102 {
+    margin-top: 64px;
+  }
+}
+._full_picture_9un1q_102 {
+  position: relative;
+  padding: 30px 0px;
+  overflow: hidden;
+}
+._full_picture_9un1q_102 picture {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+._full_picture_9un1q_102 picture::after {
+  position: absolute;
+  bottom: -1px;
+  left: 0px;
+  content: "";
+  display: block;
+  height: 60px;
+  width: 100vw;
+  background-color: #060606;
+  border-radius: 32px 32px 0px 0px;
+}
+._full_picture_9un1q_102 picture::before {
+  position: absolute;
+  top: -1px;
+  right: 0px;
+  content: "";
+  display: block;
+  height: 60px;
+  width: 100vw;
+  background-color: #060606;
+  border-radius: 0px 0px 32px 32px;
+  z-index: 1000;
+}
+@media only screen and (max-width: 767px) {
+  ._full_picture_9un1q_102 picture::after {
+    height: 10px;
+    border-radius: 24px 24px 0px 0px;
+  }
+  ._full_picture_9un1q_102 picture::before {
+    height: 10px;
+    border-radius: 0px 0px 24px 24px;
+  }
+}
+
+._grid_picture_9un1q_162 {
+  width: 100vw;
+  padding: 90px 209px;
+  display: flex;
+  column-gap: 16px;
+}
+._grid_picture_9un1q_162 li {
+  list-style: none;
+}
+._grid_picture_9un1q_162 picture {
+  margin: auto;
+  border-radius: 16px;
+  overflow: hidden;
+}
+@media only screen and (max-width: 767px) {
+  ._grid_picture_9un1q_162 {
+    padding: 30px 16px;
+  }
+}
+
+._do_double_picture_9un1q_182 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 100px;
+  padding: 90px 128px;
+}
+._do_double_picture_9un1q_182 picture {
+  margin: auto;
+  border-radius: 16px;
+  overflow: hidden;
+}
+._do_double_picture_9un1q_182._left_9un1q_193 picture:nth-child(2) {
+  margin-top: 84px;
+}
+._do_double_picture_9un1q_182._right_9un1q_196 picture:nth-child(1) {
+  margin-top: 84px;
+}
+@media only screen and (max-width: 767px) {
+  ._do_double_picture_9un1q_182 {
+    display: block;
+    padding: 30px 16px;
+  }
+  ._do_double_picture_9un1q_182._right_9un1q_196 picture:nth-child(1), ._do_double_picture_9un1q_182._left_9un1q_193 picture:nth-child(2) {
+    margin-top: 0px;
+  }
+  ._do_double_picture_9un1q_182 picture:nth-child(1) {
+    margin-bottom: 30px;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/atoms/Tag/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._do_tag_1f3yp_9 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid white;
+  border-radius: 4px;
+  width: fit-content;
+}
+._do_tag_1f3yp_9 p {
+  font-style: normal;
+  /* or 17px */
+  text-align: center;
+  color: white;
+}
+._do_tag_discret_1f3yp_25 {
+  border-color: #9B9999;
+}
+._do_tag_discret_1f3yp_25 p {
+  color: #9B9999;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Text/text.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._do_project_hero_1wlxm_17 {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  column-gap: 16px;
+  padding-left: 32px;
+  padding-right: 32px;
+  margin-bottom: 180px;
+}
+._do_project_hero_1wlxm_17 p {
+  grid-column: 2/5;
+}
+._do_project_hero_1wlxm_17 ul {
+  grid-column: 7/9;
+  margin: -4px;
+}
+._do_project_hero_1wlxm_17 ul div {
+  display: inline-block;
+  margin: 4px;
+}
+@media only screen and (max-width: 767px) {
+  ._do_project_hero_1wlxm_17 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  ._do_project_hero_1wlxm_17 p, ._do_project_hero_1wlxm_17 ul {
+    grid-column: initial;
+  }
+  ._do_project_hero_1wlxm_17 div, ._do_project_hero_1wlxm_17 p {
+    grid-column: 1/3;
+  }
+  ._do_project_hero_1wlxm_17 {
+    margin-bottom: 90px;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Experiences/experiences.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._do_experiences_1ofwd_17 {
+  margin-top: 200px;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  column-gap: 16px;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+._do_experiences_1ofwd_17 > div {
+  grid-column: 1/8;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  column-gap: 16px;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+._do_experiences_1ofwd_17 > div h2 {
+  grid-column: 1/4;
+  text-transform: uppercase;
+}
+._do_experiences_1ofwd_17 > div p {
+  grid-column: 5/8;
+}
+._do_experiences_1ofwd_17 > div {
+  margin-bottom: 80px;
+}
+._do_experiences_1ofwd_17 > ul {
+  grid-row: 2;
+  grid-column: 2/8;
+}
+._do_experiences_1ofwd_17 > ul li {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 16px;
+  padding-left: 0px;
+  padding-right: 0px;
+  border-bottom: 1px solid white;
+  padding-left: 32px;
+  padding-right: 32px;
+  align-items: center;
+}
+._do_experiences_1ofwd_17 > ul li:nth-child(1) {
+  border-top: 1px solid white;
+}
+._do_experiences_1ofwd_17 > ul li p:nth-child(2) {
+  text-align: center;
+}
+._do_experiences_1ofwd_17 > ul li p:nth-last-child(1) {
+  text-align: right;
+  opacity: 60%;
+}
+@media only screen and (max-width: 767px) {
+  ._do_experiences_1ofwd_17 > ul li {
+    padding: 8px 8px;
+  }
+  ._do_experiences_1ofwd_17 > ul li svg {
+    height: 25px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  ._do_experiences_1ofwd_17 {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  ._do_experiences_1ofwd_17 > div, ._do_experiences_1ofwd_17 > ul {
+    grid-column: 1/3;
+  }
+  ._do_experiences_1ofwd_17 > div {
+    display: block;
+  }
+  ._do_experiences_1ofwd_17 > div h2 {
+    margin-bottom: 8px;
+  }
+  ._do_experiences_1ofwd_17 > div {
+    margin-bottom: 32px;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Forms/WorkingTogether/working.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_yzf0p_9 {
+  margin-bottom: 80px;
+}
+@media screen and (min-width: 768px) {
+  ._root_yzf0p_9 {
+    margin-bottom: calc(2.9761904762vw + 57.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_yzf0p_9 {
+    margin-bottom: 100px;
+  }
+}
+._root_yzf0p_9 {
+  margin-top: 100px;
+}
+@media screen and (min-width: 768px) {
+  ._root_yzf0p_9 {
+    margin-top: calc(11.9047619048vw + 8.5714285714px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_yzf0p_9 {
+    margin-top: 180px;
+  }
+}
+._root_yzf0p_9 h2 {
+  margin-bottom: 80px;
+  text-align: center;
+  text-transform: uppercase;
+}
+._root_yzf0p_9 div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding-left: 8vw;
+  padding-right: 8vw;
+}
+._root_yzf0p_9 div div:nth-child(1) {
+  padding: 32px 16px;
+  display: block;
+  height: fit-content;
+}
+._root_yzf0p_9 div div:nth-child(1) h3 {
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+._root_yzf0p_9 div div:nth-child(1) p {
+  margin-bottom: 24px;
+}
+._root_yzf0p_9 div div:nth-child(1) {
+  border-radius: 16px;
+  border: 1px solid #3A3A3A;
+}
+._root_yzf0p_9 div div:nth-child(1) button {
+  width: 100%;
+}
+@media only screen and (max-width: 767px) {
+  ._root_yzf0p_9 div {
+    display: block;
+  }
+  ._root_yzf0p_9 div div:nth-child(1) {
+    margin-bottom: 80px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  ._root_yzf0p_9 {
+    margin-bottom: 120px;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/molecules/Forms/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_qa1g4_9 {
+  display: block;
+  width: 100%;
+  height: fit-content;
+  transition: opacity 300ms;
+  position: relative;
+}
+._root_qa1g4_9 > input {
+  margin-left: auto;
+  margin-right: 0px;
+}
+._root_qa1g4_9:disabled, ._root_qa1g4_9[disabled] {
+  opacity: 0.8;
+  pointer-events: none;
+}
+._root_qa1g4_9 ._message_qa1g4_24 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  padding: 8px;
+  height: fit-content;
+  z-index: 1;
+}
+._root_qa1g4_9 ._message_qa1g4_24[data-type=success] {
+  border-radius: 6px;
+  border: 1px solid rgb(0, 255, 26);
+  background: #1a3916;
+}
+._root_qa1g4_9 ._message_qa1g4_24[data-type=info] {
+  border-radius: 6px;
+  border: 1px solid #fc0;
+  background: #39321a;
+}
+._root_qa1g4_9 ._message_qa1g4_24 p:nth-child(1) {
+  margin: 0px;
+}
+._root_qa1g4_9 ._message_qa1g4_24 {
+  border-radius: 6px;
+  border: 1px solid #F00;
+  background: #391616;
+  animation: _messageFadeIn_qa1g4_1 300ms ease-in-out 0ms forwards;
+}
+@keyframes _messageFadeIn_qa1g4_1 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+._root_qa1g4_9 ._turnstile_qa1g4_60 {
+  margin-top: 1rem;
+}
+
+._nameRow_qa1g4_64 {
+  display: flex;
+  gap: 1rem !important;
+  width: 100%;
+  padding: 0px !important;
+}
+._nameRow_qa1g4_64 > * {
+  flex: 1 1 50%;
+  margin-bottom: 0;
+}
+@media (min-width: 768px) {
+  ._nameRow_qa1g4_64 {
+    flex-direction: row;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/atoms/Input/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_s0uix_9 {
+  margin-bottom: 40px;
+}
+._root_s0uix_9 label {
+  display: block;
+  transform: translateY(100%);
+  transition: 300ms;
+}
+._root_s0uix_9 input, ._root_s0uix_9 textarea, ._root_s0uix_9 select {
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-bottom: 1px solid white;
+  display: block;
+  width: 100%;
+}
+._root_s0uix_9 input:focus, ._root_s0uix_9 textarea:focus, ._root_s0uix_9 select:focus {
+  outline: none;
+}
+._root_s0uix_9 textarea {
+  min-height: 110px;
+}
+._root_s0uix_9:hover label, ._root_s0uix_9._not_empty_s0uix_31 label {
+  transform: translateY(-22%);
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Commitments/commitments.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_sfok5_9 {
+  padding-top: 32px;
+}
+@media screen and (min-width: 768px) {
+  ._root_sfok5_9 {
+    padding-top: calc(4.4642857143vw - 2.2857142857px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_sfok5_9 {
+    padding-top: 62px;
+  }
+}
+._root_sfok5_9 {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  column-gap: 16px;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+._root_sfok5_9 div {
+  grid-column: 1/5;
+  max-width: 600px;
+}
+._root_sfok5_9 div h2 {
+  text-transform: uppercase;
+}
+._root_sfok5_9 div h2 {
+  margin-bottom: 16px;
+}
+@media screen and (min-width: 768px) {
+  ._root_sfok5_9 div h2 {
+    margin-bottom: calc(6.5476190476vw - 34.2857142857px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_sfok5_9 div h2 {
+    margin-bottom: 60px;
+  }
+}
+._root_sfok5_9 ul {
+  grid-column: 6/8;
+}
+._root_sfok5_9 ul li {
+  display: flex;
+  align-items: center;
+}
+._root_sfok5_9 ul li {
+  margin-bottom: 0px;
+}
+@media screen and (min-width: 768px) {
+  ._root_sfok5_9 ul li {
+    margin-bottom: calc(1.1904761905vw - 9.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_sfok5_9 ul li {
+    margin-bottom: 8px;
+  }
+}
+._root_sfok5_9 ul li svg {
+  width: 14px;
+}
+@media screen and (min-width: 768px) {
+  ._root_sfok5_9 ul li svg {
+    width: calc(0.5952380952vw + 9.4285714286px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_sfok5_9 ul li svg {
+    width: 18px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  ._root_sfok5_9 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  ._root_sfok5_9 div, ._root_sfok5_9 ul {
+    grid-column: 1/3;
+  }
+  ._root_sfok5_9 ul {
+    margin-top: 32px;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Citation/citation.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_pu71b_9 {
+  margin-top: 60px;
+}
+@media screen and (min-width: 768px) {
+  ._root_pu71b_9 {
+    margin-top: calc(5.9523809524vw + 14.2857142857px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_pu71b_9 {
+    margin-top: 100px;
+  }
+}
+._root_pu71b_9 {
+  margin-bottom: 60px;
+}
+@media screen and (min-width: 768px) {
+  ._root_pu71b_9 {
+    margin-bottom: calc(5.9523809524vw + 14.2857142857px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_pu71b_9 {
+    margin-bottom: 100px;
+  }
+}
+._root_pu71b_9 {
+  grid-column: 2/16;
+  flex-direction: column;
+}
+._root_pu71b_9 h3 {
+  font-family: "Jost*";
+  margin-bottom: 32px;
+}
+._root_pu71b_9 p {
+  line-height: initial;
+}
+@media only screen and (max-width: 767px) {
+  ._root_pu71b_9 {
+    grid-column: 1/9;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/FAQ/faq.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_1vi63_9 {
+  margin-top: 200px;
+  margin-bottom: 200px;
+  grid-column: 3/15;
+}
+._root_1vi63_9 {
+  margin-bottom: 60px;
+}
+@media screen and (min-width: 768px) {
+  ._root_1vi63_9 {
+    margin-bottom: calc(20.8333333333vw - 100px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_1vi63_9 {
+    margin-bottom: 200px;
+  }
+}
+._root_1vi63_9 h2 {
+  text-align: center;
+  margin-bottom: 64px;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1vi63_9 h2 {
+    font-size: 25px;
+  }
+}
+._root_1vi63_9 ul li:nth-child(1) {
+  border-top: #9B9999 solid 1px;
+}
+._root_1vi63_9 ul li {
+  padding-top: 26px;
+  padding-bottom: 26px;
+  border-bottom: #9B9999 solid 1px;
+}
+._root_1vi63_9 ul li h3 {
+  font-family: "Jost*";
+}
+._root_1vi63_9 ul li details {
+  transition: 300ms;
+  overflow: hidden;
+}
+._root_1vi63_9 ul li details summary {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 32px;
+  gap: 16px;
+  cursor: pointer;
+}
+._root_1vi63_9 ul li details summary svg {
+  transition: 300ms;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1vi63_9 ul li details summary svg {
+    width: 28px;
+    height: 28px;
+    display: block;
+  }
+}
+._root_1vi63_9 ul li details div {
+  margin-top: 52px;
+  transition: 300ms;
+}
+._root_1vi63_9 ul li details[open] svg {
+  transform: rotate(45deg) scale(0.85);
+}
+@media only screen and (max-width: 767px) {
+  ._root_1vi63_9 {
+    margin-top: 80px;
+    grid-column: 1/9;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Steps/steps.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_1ib8b_9 {
+  grid-column: 1/18;
+}
+._root_1ib8b_9 {
+  margin-top: 80px;
+}
+@media screen and (min-width: 768px) {
+  ._root_1ib8b_9 {
+    margin-top: calc(17.8571428571vw - 57.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_1ib8b_9 {
+    margin-top: 200px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  ._root_1ib8b_9 {
+    grid-column: 1/9;
+  }
+}
+._root_1ib8b_9 h2 {
+  max-width: 550px;
+  text-transform: uppercase;
+}
+._root_1ib8b_9 ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1ib8b_9 ul {
+    grid-template-columns: repeat(3, calc(100vw - 96px));
+    width: 100%;
+    overflow: auto;
+    padding-left: 0;
+    padding-right: 0;
+    scroll-behavior: smooth;
+    scroll-snap-align: center;
+    scroll-snap-type: x proximity;
+  }
+}
+._root_1ib8b_9 ul li {
+  padding: 30px;
+  border: #3A3A3A solid 1px;
+  border-radius: 16px;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1ib8b_9 ul li {
+    width: calc(100vw - 96px);
+    scroll-behavior: smooth;
+    scroll-snap-align: center;
+    scroll-snap-type: x proximity;
+  }
+}
+._root_1ib8b_9 ul li h3 {
+  text-align: center;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+._root_1ib8b_9 ul li svg {
+  margin: auto;
+  display: block;
+  width: fit-content;
+  margin-bottom: 32px;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/molecules/ProjectItem/style.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_s8vii_9 {
+  text-decoration: none;
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+._root_s8vii_9 h3 {
+  text-transform: uppercase;
+  font-family: inherit;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+._root_s8vii_9 div {
+  border-radius: 16px;
+  height: 100%;
+  width: 100%;
+  transition: 300ms;
+  overflow: hidden;
+}
+._root_s8vii_9 div picture {
+  display: block;
+  height: 100%;
+  width: 100%;
+  scale: 1;
+  transition: 300ms;
+}
+._root_s8vii_9 div picture img {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+._root_s8vii_9:hover svg {
+  opacity: 1;
+}
+._root_s8vii_9:hover div {
+  opacity: 0.8;
+}
+._root_s8vii_9:hover div picture {
+  scale: 1.1;
+}
+._root_s8vii_9 svg {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  opacity: 0;
+  transition: 300ms;
+}
+
+._light_s8vii_60 h3 {
+  font-size: 14px;
+}
+._light_s8vii_60 svg {
+  width: 32px;
+  height: 32px;
+  bottom: 12px;
+  right: 12px;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/FeaturedProjects/featured.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_1vqtn_9 {
+  grid-column: 1/18;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1vqtn_9 {
+    grid-column: 1/9;
+  }
+}
+._root_1vqtn_9 {
+  margin-top: 80px;
+}
+@media screen and (min-width: 768px) {
+  ._root_1vqtn_9 {
+    margin-top: calc(17.8571428571vw - 57.1428571429px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_1vqtn_9 {
+    margin-top: 200px;
+  }
+}
+._root_1vqtn_9 h2 {
+  max-width: 550px;
+  text-transform: uppercase;
+  margin-bottom: 60px;
+}
+._root_1vqtn_9 > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  height: 70vh;
+  gap: 16px;
+}
+._root_1vqtn_9 > div > :nth-child(1) {
+  grid-column: 2/4;
+  grid-row: 1/4;
+}
+._root_1vqtn_9 > div > :nth-child(2) {
+  grid-column: 4/5;
+  grid-row: 2/4;
+  aspect-ratio: 4/3;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1vqtn_9 > div {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+  }
+  ._root_1vqtn_9 > div > :nth-child(1) {
+    display: block;
+    aspect-ratio: initial;
+    margin-bottom: 16px;
+  }
+  ._root_1vqtn_9 > div > :nth-child(2) {
+    display: block;
+    aspect-ratio: initial;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/molecules/Product/product.module.scss">@charset "UTF-8";
+/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_f4gyq_10 {
+  position: relative;
+  display: flex;
+  padding: 24px 20px 20px;
+  flex-direction: column;
+  align-items: stretch;
+  border-radius: 16px;
+  border: 1px solid #3A3A3A;
+  height: 100%;
+}
+@media only screen and (min-width: 768px) {
+  ._root_f4gyq_10 {
+    padding: 32px 28px 24px;
+  }
+}
+._root_f4gyq_10 ._do_tag_f4gyq_25 {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+._root_f4gyq_10 ._do_name_f4gyq_30 {
+  margin-top: 4px;
+  text-transform: uppercase;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+  opacity: 0.55;
+  padding-right: 96px;
+}
+@media only screen and (min-width: 768px) {
+  ._root_f4gyq_10 ._do_name_f4gyq_30 {
+    margin-top: 8px;
+    font-size: 13px;
+  }
+}
+._root_f4gyq_10 ._do_prices_f4gyq_47 {
+  margin-top: 12px;
+}
+._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_label_f4gyq_50 {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.45;
+}
+._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_main_f4gyq_57 {
+  margin-top: 6px;
+  font-family: "scillaregular", "Times New Roman", Times, serif;
+  font-size: 38px;
+  line-height: 1;
+}
+._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_main_f4gyq_57 {
+  font-size: 38px;
+}
+@media screen and (min-width: 768px) {
+  ._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_main_f4gyq_57 {
+    font-size: calc(1.4880952381vw + 26.5714285714px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_main_f4gyq_57 {
+    font-size: 48px;
+  }
+}
+._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_unit_f4gyq_76 {
+  font-family: "Jost*";
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  opacity: 0.6;
+}
+._root_f4gyq_10 ._do_prices_f4gyq_47 ._do_price_meta_f4gyq_82 {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.5;
+}
+._root_f4gyq_10 ._do_who_f4gyq_87 {
+  margin-top: 16px;
+  font-family: "scillaregular_italic", "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.5;
+  opacity: 0.75;
+}
+._root_f4gyq_10 ._do_who_f4gyq_87 {
+  font-size: 16px;
+}
+@media screen and (min-width: 768px) {
+  ._root_f4gyq_10 ._do_who_f4gyq_87 {
+    font-size: calc(0.4464285714vw + 12.5714285714px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_f4gyq_10 ._do_who_f4gyq_87 {
+    font-size: 19px;
+  }
+}
+._root_f4gyq_10 ._do_block_f4gyq_107 {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+._root_f4gyq_10 ._do_block_f4gyq_107 ._do_block_title_f4gyq_112 {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.45;
+}
+._root_f4gyq_10 ._do_block_f4gyq_107 ul {
+  margin-top: 12px;
+}
+._root_f4gyq_10 ._do_block_f4gyq_107 ul li + li {
+  margin-top: 10px;
+}
+._root_f4gyq_10 ._do_feature_f4gyq_125 {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+._root_f4gyq_10 ._do_feature_f4gyq_125 ._do_check_f4gyq_130 {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+._root_f4gyq_10 ._do_feature_f4gyq_125 p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+._root_f4gyq_10 ._do_feature_f4gyq_125 strong {
+  display: block;
+  font-weight: 500;
+  opacity: 0.95;
+}
+._root_f4gyq_10 ._do_feature_f4gyq_125 strong + span {
+  display: block;
+  margin-top: 1px;
+  opacity: 0.55;
+}
+._root_f4gyq_10 ._do_exclusions_f4gyq_148 li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.5;
+}
+._root_f4gyq_10 ._do_exclusions_f4gyq_148 li::before {
+  content: "—";
+  flex-shrink: 0;
+}
+._root_f4gyq_10 ._do_cta_f4gyq_160 {
+  margin-top: auto;
+  padding-top: 24px;
+}
+._root_f4gyq_10 ._do_cta_f4gyq_160 button, ._root_f4gyq_10 ._do_cta_f4gyq_160 a {
+  width: 100%;
+}
+._root_f4gyq_10._do_custom_f4gyq_167 {
+  justify-content: center;
+  align-items: center;
+}
+._root_f4gyq_10._do_custom_f4gyq_167 h3 {
+  margin-top: 0;
+}
+._root_f4gyq_10._do_custom_f4gyq_167 > p {
+  margin-top: 16px;
+  text-align: center;
+}
+@media only screen and (min-width: 768px) {
+  ._root_f4gyq_10._do_custom_f4gyq_167 > p {
+    max-width: 25vw;
+  }
+}
+@media only screen and (min-width: 768px) {
+  ._root_f4gyq_10._do_custom_f4gyq_167 ._do_cta_f4gyq_160 {
+    width: fit-content;
+  }
+}
+._root_f4gyq_10._do_custom_f4gyq_167:nth-child(4) {
+  grid-column: 1/4;
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/organisms/Section/slices/Prices/prices.module.scss">/**
+* VARIABLES FOR ALL THE SITE
+**/
+/* Create colors variables */
+/* usefuls mixins for fluid website */
+/*div {
+    @include responsive-ratio(16,9);
+} */
+._root_1it78_9 {
+  grid-column: 1/18;
+}
+._root_1it78_9 {
+  margin-top: 60px;
+}
+@media screen and (min-width: 768px) {
+  ._root_1it78_9 {
+    margin-top: calc(20.8333333333vw - 100px);
+  }
+}
+@media screen and (min-width: 1440px) {
+  ._root_1it78_9 {
+    margin-top: 200px;
+  }
+}
+._root_1it78_9 h2 {
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  max-width: 504px;
+  margin: auto;
+}
+._root_1it78_9 ._do_intro_1it78_32 {
+  max-width: 640px;
+  margin: auto;
+  text-align: center;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+._root_1it78_9 ._do_grid_1it78_39 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 46px 32px;
+  align-items: flex-start;
+  gap: 16px;
+}
+@media only screen and (max-width: 767px) {
+  ._root_1it78_9 ._do_grid_1it78_39 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 46px 0px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  ._root_1it78_9 {
+    grid-column: 1/9;
+  }
+}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/utils/SliceWrapper.astro?astro&#38;type=style&#38;index=0&#38;lang.css">div[data-astro-cid-lb36icps]{grid-column:1/16}@media only screen and (max-width: 767px){div[data-astro-cid-lb36icps]{grid-column:1/9}}.legacy-slice-missing[data-astro-cid-lb36icps]{grid-column:1/16;padding:64px 32px;background:#f3f3f3;border:1px dashed #bbb;text-align:center;color:#666}@media only screen and (max-width: 767px){.legacy-slice-missing[data-astro-cid-lb36icps]{grid-column:1/9;padding:32px 16px}}</style>
+<style data-vite-dev-id="/Users/donaelwalter/Documents/Travail/FREELANCE/PERSO/Portfolio/portfolio-rewritting-latest/src/components/templates/Landing.astro?astro&#38;type=style&#38;index=0&#38;lang.css">[data-astro-cid-loqkaeq5][data-hero-project-image]{opacity:0}.do_landing_content{opacity:0}.do_landing_icon[data-astro-cid-loqkaeq5]{width:30px}@media screen and (min-width: 768px){.do_landing_icon[data-astro-cid-loqkaeq5]{width:calc(2.0833333333vw + 14px)}}@media screen and (min-width: 1440px){.do_landing_icon[data-astro-cid-loqkaeq5]{width:44px}}h1[data-astro-cid-loqkaeq5]{max-width:1016px;width:80vw;margin:auto}.do_landing_subtitle[data-astro-cid-loqkaeq5]{text-transform:uppercase;font-weight:medium;margin:auto;margin-bottom:62px;max-width:600px;width:80vw}.do_landing_subtitle[data-astro-cid-loqkaeq5]{margin-bottom:32px}@media screen and (min-width: 768px){.do_landing_subtitle[data-astro-cid-loqkaeq5]{margin-bottom:calc(4.4642857143vw - 2.2857142857px)}}@media screen and (min-width: 1440px){.do_landing_subtitle[data-astro-cid-loqkaeq5]{margin-bottom:62px}}.do_landing_content[data-astro-cid-loqkaeq5]{display:grid;grid-template-columns:repeat(16,1fr);column-gap:16px;padding-left:32px;padding-right:32px}@media only screen and (max-width: 767px){.do_landing_content[data-astro-cid-loqkaeq5]{display:grid;grid-template-columns:repeat(8,1fr);column-gap:8px;padding-left:16px;padding-right:16px}}.do_landing_content[data-astro-cid-loqkaeq5]>h1[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>h2[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>h3[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>h4[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>p[data-astro-cid-loqkaeq5]{grid-column:2/11}@media only screen and (max-width: 767px){.do_landing_content[data-astro-cid-loqkaeq5]>h1[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>h2[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>h3[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>h4[data-astro-cid-loqkaeq5],.do_landing_content[data-astro-cid-loqkaeq5]>p[data-astro-cid-loqkaeq5]{grid-column:1/9}}.do_landing_content[data-astro-cid-loqkaeq5] p[data-astro-cid-loqkaeq5]{margin-top:16px}.do_landing_content[data-astro-cid-loqkaeq5] [data-astro-cid-loqkaeq5]{grid-column:1/13}@media only screen and (max-width: 767px){.do_landing_content[data-astro-cid-loqkaeq5] [data-astro-cid-loqkaeq5]{grid-column:1/9}}.do_landing_cta[data-astro-cid-loqkaeq5]{margin-top:32px}@media screen and (min-width: 768px){.do_landing_cta[data-astro-cid-loqkaeq5]{margin-top:calc(13.0952380952vw - 68.5714285714px)}}@media screen and (min-width: 1440px){.do_landing_cta[data-astro-cid-loqkaeq5]{margin-top:120px}}.do_landing_cta[data-astro-cid-loqkaeq5]{margin-bottom:32px}@media screen and (min-width: 768px){.do_landing_cta[data-astro-cid-loqkaeq5]{margin-bottom:calc(7.1428571429vw - 22.8571428571px)}}@media screen and (min-width: 1440px){.do_landing_cta[data-astro-cid-loqkaeq5]{margin-bottom:80px}}.do_landing_cta[data-astro-cid-loqkaeq5]{padding-left:16px}@media screen and (min-width: 768px){.do_landing_cta[data-astro-cid-loqkaeq5]{padding-left:calc(2.380952381vw - 2.2857142857px)}}@media screen and (min-width: 1440px){.do_landing_cta[data-astro-cid-loqkaeq5]{padding-left:32px}}.do_landing_cta[data-astro-cid-loqkaeq5]{padding-right:16px}@media screen and (min-width: 768px){.do_landing_cta[data-astro-cid-loqkaeq5]{padding-right:calc(2.380952381vw - 2.2857142857px)}}@media screen and (min-width: 1440px){.do_landing_cta[data-astro-cid-loqkaeq5]{padding-right:32px}}.do_landing_cta[data-astro-cid-loqkaeq5]{height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;margin:auto;max-width:1440px;text-align:center}.do_landing_cta[data-astro-cid-loqkaeq5] h2{text-transform:uppercase}.do_landing_cta[data-astro-cid-loqkaeq5]>div[data-astro-cid-loqkaeq5]{display:flex;flex-direction:column;justify-content:center;max-width:900px;text-align:center}.do_landing_cta[data-astro-cid-loqkaeq5]>div[data-astro-cid-loqkaeq5]{gap:16px}@media screen and (min-width: 768px){.do_landing_cta[data-astro-cid-loqkaeq5]>div[data-astro-cid-loqkaeq5]{gap:calc(2.380952381vw - 2.2857142857px)}}@media screen and (min-width: 1440px){.do_landing_cta[data-astro-cid-loqkaeq5]>div[data-astro-cid-loqkaeq5]{gap:32px}}.do_landing_cta[data-astro-cid-loqkaeq5]>div[data-astro-cid-loqkaeq5]>div[data-astro-cid-loqkaeq5]{margin:auto;width:fit-content}@media only screen and (max-width: 767px){.do_landing_cta[data-astro-cid-loqkaeq5]{flex-direction:column;gap:32px}}</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>*,*::before,*::after{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}</style></head>  <body data-barba="wrapper" id="top"> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><astro-island uid="t61WL" prefix="r10" component-url="/src/components/molecules/Header/index..tsx" component-export="default" renderer-url="/node_modules/.vite/deps/@astrojs_react_client__js.js?v=1cfec9ef" props="{&quot;type&quot;:[0,null]}" ssr client="load" before-hydration-url="/@id/astro:scripts/before-hydration.js" opts="{&quot;name&quot;:&quot;Header&quot;,&quot;value&quot;:true}" server-render-time="14.48233299999265" await-children>  <header class="_do_header_1v645_37"><ul><li><a href="/projects" target="_self" class="do-text-xs">All Projects</a></li><li><button type="button" class="do-text-xs" aria-expanded="false" aria-controls="_r10R_16_">Portfolio<svg width="16" height="8" viewBox="0 0 16 8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g clip-path="url(#clip0_2536_1014)"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.52599 6.77113L3.75466 2.9998L4.69732 2.05713L7.99732 5.35713L11.2973 2.05713L12.24 2.9998L8.46866 6.77113C8.34364 6.89611 8.1741 6.96632 7.99732 6.96632C7.82055 6.96632 7.65101 6.89611 7.52599 6.77113Z" fill="#CCCCCC"></path></g><defs><clipPath id="clip0_2536_1014"><rect width="8" height="16" fill="white" transform="translate(16) rotate(90)"></rect></clipPath></defs></svg></button><ul id="_r10R_16_" data-open="false" class="_do_submenu_1v645_89"><li><a href="/projects/design/" target="_self" class="do-text-xs">Design, brand &amp; interfaces</a></li><li><a href="/projects/development/" target="_self" class="do-text-xs">Web/Product Development</a></li><li><a href="/projects/photography/" target="_self" class="do-text-xs">Photography</a></li></ul></li></ul><a href="/" class="do-text-xs _doLogo_header_2bnmh_9">DONAËL WALTER</a><ul><li><a href="/about" target="_self" class="do-text-xs">About</a></li><li><a href="/blog/" target="_self" class="do-text-xs">Blog</a></li><li><a href="/overflow-design-build-partner/" target="_self" class="do-text-xs">Prices</a></li></ul></header><section class="_do_mobile_menu_1v645_30 false"><button>Menu</button></section><!--astro:end--></astro-island> <main data-barba="container" id="container"> <astro-island uid="Z1gr3xA" prefix="r21" component-url="/src/components/molecules/Heading/index.tsx" component-export="default" renderer-url="/node_modules/.vite/deps/@astrojs_react_client__js.js?v=1cfec9ef" props="{&quot;data-astro-cid-loqkaeq5&quot;:[0,true]}" ssr client="load" before-hydration-url="/@id/astro:scripts/before-hydration.js" opts="{&quot;name&quot;:&quot;Heading&quot;,&quot;value&quot;:true}" server-render-time="0.17554100003326312" await-children><section class="_root_du2od_9"><astro-slot><svg class="do_landing_icon" width="44" height="49" viewBox="0 0 44 49" fill="none" xmlns="http://www.w3.org/2000/svg" data-astro-cid-loqkaeq5> <path d="M21.9293 0.660645C21.7878 13.8058 31.6913 24.5053 44 24.3525H43.4341C31.4084 24.5053 21.7878 35.2049 21.9293 48.1972V48.0443C21.7878 35.052 12.0257 24.6582 0.141478 24.5053H0C12.0257 24.3525 21.9293 13.8058 21.9293 0.660645Z" fill="white" data-astro-cid-loqkaeq5></path> </svg><h1 data-astro-cid-loqkaeq5>Design and Engineering Partner</h1> <p class="do_landing_subtitle" data-astro-cid-loqkaeq5>Freelance design and web engineering services.</p> </astro-slot><astro-slot name="subtitle"><div data-slot="subtitle" data-astro-cid-loqkaeq5> <a class="_root_lopad_9" href="#prices">
+See prices
+</a> </div></astro-slot></section><!--astro:end--></astro-island> <div data-hero-project-image data-astro-cid-loqkaeq5> <astro-island uid="1sxdOQ" prefix="r13" component-url="/src/components/organisms/Section/index.tsx" component-export="default" renderer-url="/node_modules/.vite/deps/@astrojs_react_client__js.js?v=1cfec9ef" props="{&quot;type&quot;:[0,&quot;media-h-picture&quot;],&quot;url&quot;:[0,&quot;image-ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801-png&quot;],&quot;alt&quot;:[0,&quot;Design engineer for agencies&quot;],&quot;widthDesktop&quot;:[0,1376],&quot;heightDesktop&quot;:[0,400],&quot;widthMobile&quot;:[0,640],&quot;heightMobile&quot;:[0,200],&quot;lazy&quot;:[0,true],&quot;data-astro-cid-loqkaeq5&quot;:[0,true]}" ssr client="load" before-hydration-url="/@id/astro:scripts/before-hydration.js" opts="{&quot;name&quot;:&quot;Section&quot;,&quot;value&quot;:true}" server-render-time="18.175125000008848" await-children><section class="_hero_picture_9un1q_64"><picture url="image-ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801-png" alt="Design engineer for agencies" widthDesktop="1376" heightDesktop="400" widthMobile="640" heightMobile="200" data-scc-component="true" style="aspect-ratio:2752 / 801"><source type="image/webp" media="(max-width: 767px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=0,1,2752,800&amp;w=640&amp;h=186&amp;fm=webp&amp;q=72&amp;fit=max 640w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1280&amp;h=373&amp;fm=webp&amp;q=72&amp;fit=max 1280w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/jpeg" media="(max-width: 767px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=0,1,2752,800&amp;w=640&amp;h=186&amp;fm=jpg&amp;q=75&amp;fit=max 640w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1280&amp;h=373&amp;fm=jpg&amp;q=75&amp;fit=max 1280w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/webp" media="(min-width: 1441px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=webp&amp;q=72&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=webp&amp;q=72&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/jpeg" media="(min-width: 1441px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=jpg&amp;q=75&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=jpg&amp;q=75&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/webp" media="(min-width: 768px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=webp&amp;q=72&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=webp&amp;q=72&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/jpeg" media="(min-width: 768px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=jpg&amp;q=75&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=jpg&amp;q=75&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><img data-src="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=jpg&amp;q=75&amp;fit=max" alt="Design engineer for agencies" width="1376" height="400" sizes="(max-width: 767px) 640px, 1376px" decoding="async"/><div class="picture-blur"><img src="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=41,0,2670,801&amp;w=20&amp;h=6&amp;fm=jpg&amp;q=75&amp;fit=max" alt="Design engineer for agencies" width="1376" height="400"/></div><noscript><source type="image/webp" media="(max-width: 767px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=0,1,2752,800&amp;w=640&amp;h=186&amp;fm=webp&amp;q=72&amp;fit=max 640w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1280&amp;h=373&amp;fm=webp&amp;q=72&amp;fit=max 1280w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/jpeg" media="(max-width: 767px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=0,1,2752,800&amp;w=640&amp;h=186&amp;fm=jpg&amp;q=75&amp;fit=max 640w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1280&amp;h=373&amp;fm=jpg&amp;q=75&amp;fit=max 1280w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/webp" media="(min-width: 1441px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=webp&amp;q=72&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=webp&amp;q=72&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/jpeg" media="(min-width: 1441px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=jpg&amp;q=75&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=jpg&amp;q=75&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/webp" media="(min-width: 768px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=webp&amp;q=72&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=webp&amp;q=72&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><source type="image/jpeg" media="(min-width: 768px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=jpg&amp;q=75&amp;fit=max 1376w, https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?w=2752&amp;h=801&amp;fm=jpg&amp;q=75&amp;fit=max 2752w" sizes="(max-width: 767px) 640px, 1376px"/><img src="https://cdn.sanity.io/images/6mijc31d/production/ab7fab460db7af19de8b611a09c5f50d4dfbbe7a-2752x801.png?rect=2,0,2749,801&amp;w=1376&amp;h=401&amp;fm=jpg&amp;q=75&amp;fit=max" alt="Design engineer for agencies" width="1376" height="400" sizes="(max-width: 767px) 640px, 1376px" decoding="async"/></noscript></picture></section><!--astro:end--></astro-island> </div> <div data-hero-project-image data-astro-cid-loqkaeq5> <section class="_root_sfok5_9"><div><h2 class="do-text-xl">What You Can Count On</h2><p>A hybrid design + frontend partner who turns strong visual direction into premium, production-ready websites/products</p></div><ul><li><svg width="26" height="27" viewBox="0 0 26 27" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(#filter0_f_1776_1259)"><circle cx="13" cy="13.803" r="9" fill="#6AC224"></circle></g><circle cx="13" cy="13.803" r="6" fill="#42FF00"></circle><defs><filter id="filter0_f_1776_1259" x="0" y="0.802979" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1776_1259"></feGaussianBlur></filter></defs></svg>Senior hybrid partner</li><li><svg width="26" height="27" viewBox="0 0 26 27" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(#filter0_f_1776_1259)"><circle cx="13" cy="13.803" r="9" fill="#6AC224"></circle></g><circle cx="13" cy="13.803" r="6" fill="#42FF00"></circle><defs><filter id="filter0_f_1776_1259" x="0" y="0.802979" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1776_1259"></feGaussianBlur></filter></defs></svg>Premium, production-ready work</li><li><svg width="26" height="27" viewBox="0 0 26 27" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(#filter0_f_1776_1259)"><circle cx="13" cy="13.803" r="9" fill="#6AC224"></circle></g><circle cx="13" cy="13.803" r="6" fill="#42FF00"></circle><defs><filter id="filter0_f_1776_1259" x="0" y="0.802979" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1776_1259"></feGaussianBlur></filter></defs></svg>Reliable collaboration</li><li><svg width="26" height="27" viewBox="0 0 26 27" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(#filter0_f_1776_1259)"><circle cx="13" cy="13.803" r="9" fill="#6AC224"></circle></g><circle cx="13" cy="13.803" r="6" fill="#42FF00"></circle><defs><filter id="filter0_f_1776_1259" x="0" y="0.802979" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1776_1259"></feGaussianBlur></filter></defs></svg>Attention to craft</li><li><svg width="26" height="27" viewBox="0 0 26 27" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(#filter0_f_1776_1259)"><circle cx="13" cy="13.803" r="9" fill="#6AC224"></circle></g><circle cx="13" cy="13.803" r="6" fill="#42FF00"></circle><defs><filter id="filter0_f_1776_1259" x="0" y="0.802979" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1776_1259"></feGaussianBlur></filter></defs></svg>Maintainable deliveries </li><li><svg width="26" height="27" viewBox="0 0 26 27" fill="none" xmlns="http://www.w3.org/2000/svg"><g filter="url(#filter0_f_1776_1259)"><circle cx="13" cy="13.803" r="9" fill="#6AC224"></circle></g><circle cx="13" cy="13.803" r="6" fill="#42FF00"></circle><defs><filter id="filter0_f_1776_1259" x="0" y="0.802979" width="26" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_1776_1259"></feGaussianBlur></filter></defs></svg>Long-term thinking </li></ul></section> </div> <section class="do_landing_content" data-astro-cid-loqkaeq5> <!---Managfe Citation --><astro-island uid="1yegKx" prefix="r19" component-url="/src/components/organisms/Section/slices/FeaturedProjects/index.tsx" component-export="default" renderer-url="/node_modules/.vite/deps/@astrojs_react_client__js.js?v=1cfec9ef" props="{&quot;project_one&quot;:[0,{&quot;_createdAt&quot;:[0,&quot;2024-04-18T14:43:01Z&quot;],&quot;_id&quot;:[0,&quot;3881cd4f-9986-455c-99a5-4e7c69b8d232&quot;],&quot;_rev&quot;:[0,&quot;X3VRdat2e42iQp8yfL0EDd&quot;],&quot;_system&quot;:[0,{&quot;base&quot;:[0,{&quot;id&quot;:[0,&quot;3881cd4f-9986-455c-99a5-4e7c69b8d232&quot;],&quot;rev&quot;:[0,&quot;XgN7SDWJMMN5zwpnlD4Xun&quot;]}]}],&quot;_type&quot;:[0,&quot;project&quot;],&quot;_updatedAt&quot;:[0,&quot;2026-11-26T01:56:38Z&quot;],&quot;category&quot;:[0,&quot;design&quot;],&quot;content&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;baa86301e54a&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;2a9deeccf78a&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Logo Design&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-3980284365cc842f6d244bd8d0766df9dd5e2c11-2880x2048-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;2dff7af56bcd&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;95f9f08b99fa&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Branding colors &quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-9560a4482c124cc97ef6505d33f97635ffa7eaa2-2880x2048-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;819d41d579e1&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;57a21613c1d5&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Cover coffee shop&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-6411faecff039ef9bcec989f906ee943db170f75-2048x1101-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,true]}],[0,{&quot;_key&quot;:[0,&quot;e70883949d17&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;3afb0546442f0&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;\&quot;The Créa Club positions itself as a haven of creativity, offering a stimulating professional environment designed to meet the needs of artists and creative professionals.\nOur mission is to provide flexible workspaces, state-of-the-art equipment for multimedia content production, and an atmosphere conducive to exchange and inspiration.\nOur services include private coworking spaces, studios equipped for audiovisual recordings and event facilities.\nWhat&#39;s more, our dedicated baristas and bartenders ensure that our members can focus on their creativity, while enjoying delicious coffee drinks.\&quot;&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}],[0,{&quot;_key&quot;:[0,&quot;875fa0545f51&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;472f71bd6c90&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}],[0,{&quot;_key&quot;:[0,&quot;e99ca3be73d3&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;bbc230bd3468&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Stationery&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-7e347ed20342007ae3a76b33d2b57d2785fea0d2-2048x1305-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;e6313fb70506&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;c08f35087d4c&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Stationery poster &quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-df2ff6ea041fe687640d7ba4a1988d255fa58082-2048x1305-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;f9a630bab3be&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;9fa9897c901f&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Ilutrator picture poster&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-ea09643b169b0a76a481e2a2f60001c965f36f06-2048x1305-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;278a925b0857&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;dd2231dfef5d&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Valise - mockups&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-c8fd55280d8f643f1d424e4674c78984aaf14f00-2048x1101-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,true]}],[0,{&quot;_key&quot;:[0,&quot;505dcbd65440&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;23fa2f0ca11d&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Social Media&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-a3d0437cc5d73bdfebe5c00890f30997d9e48d50-2048x1305-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}],[0,{&quot;_key&quot;:[0,&quot;22bf86403f64&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Website - Design&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-6afcb70a59cf582e50159c716ad038ad431a8398-2048x1305-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;position&quot;:[0,&quot;left&quot;]}],[0,{&quot;_key&quot;:[0,&quot;476a87c2929a&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;742ca3c567ff&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Store &quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-b108e562d6acb7f112225e4103aa0adef5644275-2048x1210-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,true]}],[0,{&quot;_key&quot;:[0,&quot;7879e3477141&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;5256ee5e2dcb&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}],[0,{&quot;_key&quot;:[0,&quot;9cb9a5ad14f2&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;13bf484971ef0&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;THANKS / MERCI\n\nA fictional project imagined by Donaël Walter\nApril 2024&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}]]],&quot;cover&quot;:[0,{&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Cover Le Créa Club - Mockup&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}],&quot;introduction&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;191f650e2eec&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;ea62522cbe470&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;\&quot;Le Créa Club\&quot; is a coworking and coffee shop place. Its focus is to provide a framework for all creative people.&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}]]],&quot;name&quot;:[0,&quot;Le Créa Club&quot;],&quot;seoDescription&quot;:[0,&quot;Branding and site I designed for Le Créa Club, a fictional Lyon coworking and coffee spot, for the RVB Challenge.&quot;],&quot;seoImage&quot;:[0,{&quot;_type&quot;:[0,&quot;image&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-d40067838002ec5c604227ed78824087e1fed328-1200x675-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}],&quot;seoKeywords&quot;:[0,&quot;Le Créa Club, coworking branding, Lyon, logo design, web design, poster design, social media, fictional project, Donaël Walter&quot;],&quot;seoSlug&quot;:[0,{&quot;_type&quot;:[0,&quot;slug&quot;],&quot;current&quot;:[0,&quot;le-crea-club&quot;]}],&quot;seoTitle&quot;:[0,&quot;Le Créa Club&quot;],&quot;skills&quot;:[1,[[0,&quot;Branding&quot;],[0,&quot;Web Design&quot;],[0,&quot;Logo Design&quot;],[0,&quot;Social Media&quot;],[0,&quot;Poster Design&quot;]]],&quot;subtitle&quot;:[0,&quot;Lyon - France - Fictional Brand&quot;],&quot;tag&quot;:[0,&quot;Branding&quot;]}],&quot;project_two&quot;:[0,{&quot;_createdAt&quot;:[0,&quot;2023-04-02T13:44:09Z&quot;],&quot;_id&quot;:[0,&quot;959ca58d-e47d-437f-bfb7-312262ee737c&quot;],&quot;_rev&quot;:[0,&quot;X3VRdat2e42iQp8yfL0EDd&quot;],&quot;_system&quot;:[0,{&quot;base&quot;:[0,{&quot;id&quot;:[0,&quot;959ca58d-e47d-437f-bfb7-312262ee737c&quot;],&quot;rev&quot;:[0,&quot;0U3A2OMaj7JvuFaN00eRHH&quot;]}]}],&quot;_type&quot;:[0,&quot;project&quot;],&quot;_updatedAt&quot;:[0,&quot;2026-11-26T01:56:38Z&quot;],&quot;category&quot;:[0,&quot;development&quot;],&quot;content&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;ec8282b2d9c7&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;2ed0bfe7590f&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Home&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-796c4ad96efa82cf1f28230ef574cbd02503ab68-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;ac975d81bb79&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;7d9c75388ab8&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Events section&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-ce0cbe23482d239cba523507b04126af687c748b-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;6d9eb216f393&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;3b06b0ad8d3b0&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;We collaborated with Librairie Expérience on a complete overhaul (DA, UI/UX Design, Development) of their website, after more than 10 years without evolution.&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}],[0,{&quot;_key&quot;:[0,&quot;5595ee92c7a0&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;758ae28b2ada&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Project&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-996e63b25d984ba2c3b6c63dc8191395b75f6b87-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;8cf6af5dc512&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;2c666c56345e&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Coups de coeur &quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-9981a130e20b082665d1f28f1f069a3f145e72e1-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;a7fffe29f597&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;c3e0960dd4050&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;The site is a hybrid platform (e-commerce, blog, showcase) bringing together our customer&#39;s community and their various services.&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}],[0,{&quot;_key&quot;:[0,&quot;90771e05cf24&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;c7ac44f12755&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Recherche &quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-ddf9e76feec9832384bd4f1c3c6f66e7e9e472fd-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,true]}],[0,{&quot;_key&quot;:[0,&quot;5f02aa0cf243&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;351d6459444b&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Login screen&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-77c9f14238864c9377bc08216f3eefd0e27cf646-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;1a52422b8165&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;3e6f7fa53b16&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Product page&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-cb9ac17646459985d5ae7f460bc5ba26f62062f5-3420x1966-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;isFull&quot;:[0,false]}],[0,{&quot;_key&quot;:[0,&quot;9499d00479de&quot;],&quot;_type&quot;:[0,&quot;images&quot;],&quot;images&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;df32b8ccea04&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Sérigraphies left&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-a753b8c04eab61b79706c60782496de21030b2f1-514x910-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}],[0,{&quot;_key&quot;:[0,&quot;b2418382d070&quot;],&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;Your cart is empty&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-98c615cf23d40a2510736085ef90be33553e8c23-514x910-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}]]],&quot;position&quot;:[0,&quot;left&quot;]}],[0,{&quot;_key&quot;:[0,&quot;d3c7bf3cb9ec&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;93831f76ec16&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}]]],&quot;cover&quot;:[0,{&quot;_type&quot;:[0,&quot;image&quot;],&quot;alt&quot;:[0,&quot;\&quot;Librairie Expérience\&quot; cover &quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}],&quot;introduction&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;830d6de444ed&quot;],&quot;_type&quot;:[0,&quot;block&quot;],&quot;children&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;d091eab664040&quot;],&quot;_type&quot;:[0,&quot;span&quot;],&quot;marks&quot;:[1,[]],&quot;text&quot;:[0,&quot;Store specializing in comics, offering events, meetings with authors and book signings. An independent bookshop since 1973.&quot;]}]]],&quot;markDefs&quot;:[1,[]],&quot;style&quot;:[0,&quot;normal&quot;]}]]],&quot;name&quot;:[0,&quot;Librairie Expérience&quot;],&quot;seoDescription&quot;:[0,&quot;The new site for Librairie Expérience, an independent comics bookshop in Lyon since 1973. Shop, blog, events.&quot;],&quot;seoImage&quot;:[0,{&quot;_type&quot;:[0,&quot;image&quot;],&quot;asset&quot;:[0,{&quot;_ref&quot;:[0,&quot;image-eb8a85033f4e9611847ba954d155b74f82398eb4-1200x675-png&quot;],&quot;_type&quot;:[0,&quot;reference&quot;]}]}],&quot;seoKeywords&quot;:[0,&quot;Librairie Expérience website, comics bookshop Lyon, e-commerce, front-end development, back-end development, motion design, Donaël Walter&quot;],&quot;seoSlug&quot;:[0,{&quot;_type&quot;:[0,&quot;slug&quot;],&quot;current&quot;:[0,&quot;librairie-experience&quot;]}],&quot;seoTitle&quot;:[0,&quot;Librairie Expérience&quot;],&quot;skills&quot;:[1,[[0,&quot;Lead Development&quot;],[0,&quot;Front-End Development &quot;],[0,&quot;Back-End Development &quot;],[0,&quot;Creative Development &quot;],[0,&quot;Motion Design &quot;]]],&quot;subtitle&quot;:[0,&quot;Comics Library in Lyon, France &quot;],&quot;tag&quot;:[0,&quot;E-commerce - Showcase site&quot;]}],&quot;data-astro-cid-lb36icps&quot;:[0,true]}" ssr client="load" before-hydration-url="/@id/astro:scripts/before-hydration.js" opts="{&quot;name&quot;:&quot;FeaturedProjects&quot;,&quot;value&quot;:true}" server-render-time="4.27883299998939" await-children><section class="_root_1vqtn_9"><h2 class="do-text-xl">Featured <br/>Projects</h2><div><div><a href="/projects/design/le-crea-club" class="_root_s8vii_9"><h3 class="do-text-s">Le Créa Club - design</h3><div><picture url="image-2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762-png" widthDesktop="680" heightDesktop="500" widthMobile="300" heightMobile="500" alt="Cover Le Créa Club - Mockup" data-scc-component="true"><source type="image/webp" media="(max-width: 767px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=300&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=600&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(max-width: 767px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=300&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=600&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 1441px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 1441px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 768px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 768px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><img data-src="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max" alt="Cover Le Créa Club - Mockup" width="680" height="500" sizes="(max-width: 767px) 300px, 680px" decoding="async"/><div class="picture-blur"><img src="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=148,0,2349,1762&amp;w=20&amp;h=15&amp;fm=jpg&amp;q=75&amp;fit=max" alt="Cover Le Créa Club - Mockup" width="680" height="500"/></div><noscript><source type="image/webp" media="(max-width: 767px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=300&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=600&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(max-width: 767px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=300&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=794,0,1057,1762&amp;w=600&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 1441px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 1441px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 768px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 768px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><img src="https://cdn.sanity.io/images/6mijc31d/production/2ba7aae529da580a0c84bca09a9603565e0a5d17-2644x1762.png?rect=124,0,2396,1762&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max" alt="Cover Le Créa Club - Mockup" width="680" height="500" sizes="(max-width: 767px) 300px, 680px" decoding="async"/></noscript></picture></div><svg width="46" height="43" viewBox="0 0 46 43" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_139_0)"><path d="M22.9184 12.3202C22.8369 19.2453 28.5461 24.882 35.6418 24.8015H35.3156C28.383 24.882 22.8369 30.5187 22.9184 37.3633V37.2827C22.8369 30.4382 17.2092 24.9625 10.3581 24.882H10.2766C17.2092 24.8015 22.9184 19.2453 22.9184 12.3202Z" fill="white"></path><path d="M3.09927 23.5132C1.38651 23.2716 -0.244697 21.7417 -1.63438e-05 19.5675C0.0815439 18.7623 0.407785 18.3596 0.570906 17.4739L3.34396 17.5544C1.38651 17.5544 0.326225 18.4402 0.163104 19.5675C-0.0815766 21.2585 1.38651 22.2248 3.2624 22.4664C5.13828 22.708 6.68793 22.0638 6.93261 20.4533C7.09573 19.3259 6.60637 18.2791 5.54608 17.7154C6.93261 18.3596 7.17729 19.648 7.09573 20.4533C6.85105 22.6274 4.8936 23.6742 3.09927 23.5132Z" fill="white"></path><path d="M7.50351 17.6347C7.74819 16.9906 7.25883 16.749 4.81202 15.4606C2.36521 14.1722 1.87585 13.9306 1.46805 14.4943L2.36521 12.8033C2.36521 13.2864 2.77301 13.4475 5.21982 14.7359C7.34039 15.8632 8.07443 16.2658 8.64535 15.219C9.46096 13.6891 8.56379 12.4812 7.66663 11.7565L9.7872 13.4475L7.50351 17.6347Z" fill="white"></path><path d="M10.2766 12.9644C10.4397 12.5618 10.0319 12.2397 7.99288 10.3876C5.95388 8.53558 5.62764 8.21348 5.13828 8.45505L6.5248 7.00562C6.117 7.56929 6.5248 7.97191 8.56381 9.74344C10.6028 11.5955 11.0922 11.9176 11.5815 11.515L10.2766 12.9644Z" fill="white"></path><path d="M9.78721 8.29401C8.80848 6.84457 8.97161 4.58989 10.8475 3.46255C11.5 3.05993 12.0709 2.9794 12.8049 2.57678L14.5177 4.67042C13.2943 3.14045 11.9078 2.9794 10.9291 3.54307C9.46097 4.42884 9.70565 6.20038 10.6844 7.73034C11.6631 9.2603 13.2127 10.1461 14.5993 9.17978C15.4964 8.61611 16.0673 7.56929 15.8227 6.44195C16.2305 7.89139 15.3333 8.93821 14.6808 9.34083C12.8049 10.6292 10.7659 9.82397 9.78721 8.29401Z" fill="white"></path><path d="M17.1276 7.81086C17.7801 7.56929 17.6986 7.08614 17.2092 4.34831C16.7198 1.61049 16.5567 1.12734 15.9042 1.12734L17.8617 0.805243C17.4539 1.04682 17.5354 1.52996 18.1064 4.18727C18.5957 6.84457 18.7588 7.40824 19.1666 7.40824L17.1276 7.81086ZM21.3688 7.00562C19.5744 5.47566 19.0851 4.99251 18.1064 4.10674C19.0035 2.41573 19.5744 1.61049 20.4716 0.322097L22.1028 0C20.7979 0.322097 19.7376 1.52996 18.6773 3.38202C19.8191 4.42884 20.2269 4.83146 21.1241 5.47566C21.8581 6.03933 23 6.76405 24.0603 6.52247L21.3688 7.00562Z" fill="white"></path><path d="M31.5638 9.09914L29.6879 8.37442C30.3404 8.53547 30.5851 8.05232 31.5638 5.47554L28.1383 4.18715C27.1596 6.76393 26.9964 7.24708 27.5674 7.56917L25.6915 6.84446C26.1808 6.84446 26.2624 6.36131 27.3227 3.78453C28.3014 1.20775 28.4645 0.80513 28.1383 0.483032L30.0142 1.20775C29.3617 1.0467 29.117 1.52985 28.2198 4.0261L31.6454 5.31449C32.6241 2.81824 32.7057 2.33509 32.1347 2.01299L34.0106 2.73771C33.5213 2.73771 33.3581 3.22086 32.3794 5.79764C31.4007 8.37442 31.2376 8.85756 31.5638 9.09914Z" fill="white"></path><path d="M35.1525 7.73038C37.0283 5.71727 37.4361 5.31465 36.9468 4.75098L40.2092 7.8109L39.0674 9.42139C39.8014 8.29405 39.4752 7.32776 38.578 6.44199L38.0886 6.03937C37.6808 6.36146 37.0283 6.92513 35.8865 8.133L36.7837 9.01877C37.3546 9.50191 37.9255 9.26034 38.6596 8.53562L36.3759 10.9514C37.1099 10.2266 37.1915 9.58244 36.7021 9.09929L35.8049 8.21352C34.2553 9.82401 33.8475 10.4682 33.6844 10.7903L33.9291 11.0319C35.3156 12.3203 36.539 12.4008 37.6808 11.4345L35.8865 13.045L32.2979 9.74349C32.7872 10.1461 33.195 9.74349 35.1525 7.73038Z" fill="white"></path><path d="M36.2943 13.6891C36.7021 14.2528 37.1915 14.0112 39.7198 12.8033C42.2482 11.5955 42.7376 11.3539 42.4929 10.7097L43.6347 13.1254C44.2872 14.4944 43.8794 15.6217 43.0638 16.0243C42.0035 16.5075 40.7801 15.8633 40.2908 14.7359C40.617 15.3801 40.4539 16.2659 40.1276 16.8296C39.1489 18.6816 38.9042 18.8427 39.5567 20.2116L38.3333 17.7153C39.5567 16.1854 40.2908 14.7359 39.883 13.8502C40.5354 15.058 41.5957 15.5412 42.7376 14.9775C43.4716 14.5749 43.961 13.7696 43.4716 12.8033C43.3085 12.5618 43.1454 12.3202 42.9823 12.2397C42.7376 12.3202 41.7589 12.7228 41.1064 13.0449L40.1276 13.5281C37.5993 14.7359 37.1099 15.058 37.5177 16.0243L36.2943 13.6891Z" fill="white"></path><path d="M42.2482 19.6479C45.0213 19.4064 45.5922 19.3258 45.5922 18.6816L46 23.1105L44.0425 23.5936C45.3475 23.2715 45.7553 22.3052 45.6737 21.0168V20.3727C45.1844 20.2921 44.2872 20.3727 42.5745 20.4532L42.656 21.7416C42.7376 22.4663 43.3085 22.7079 44.3688 22.6273L41.0248 22.9494C42.0851 22.8689 42.5745 22.4663 42.4929 21.8221L42.4113 20.5337C40.1276 20.6947 39.3936 20.9363 39.1489 21.0168V21.3389C39.312 23.191 40.2092 24.0768 41.5957 24.1573H39.1489L38.7411 19.3258C38.9858 19.97 39.5567 19.8895 42.2482 19.6479Z" fill="white"></path><path d="M42.2482 27.5394C40.1276 36.1555 32.2978 42.5975 22.9184 42.5975C13.539 42.5975 5.70919 36.1555 3.58862 27.5394H3.18082C5.30138 36.3971 13.3759 43.0001 22.9184 43.0001C32.461 43.0001 40.5354 36.3971 42.656 27.5394H42.2482Z" fill="white"></path></g><defs><clipPath id="clip0_139_0"><rect width="46" height="43" fill="white"></rect></clipPath></defs></svg></a></div><div><a href="/projects/development/librairie-experience" class="_root_s8vii_9"><h3 class="do-text-s">Librairie Expérience - development</h3><div><picture url="image-bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474-png" widthDesktop="680" heightDesktop="500" widthMobile="300" heightMobile="500" alt="&quot;Librairie Expérience&quot; cover " data-scc-component="true"><source type="image/webp" media="(max-width: 767px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=300&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=600&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(max-width: 767px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=300&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=600&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 1441px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 1441px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 768px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 768px)" data-src-set="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><img data-src="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max" alt="&quot;Librairie Expérience&quot; cover " width="680" height="500" sizes="(max-width: 767px) 300px, 680px" decoding="async"/><div class="picture-blur"><img src="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=458,0,1965,1474&amp;w=20&amp;h=15&amp;fm=jpg&amp;q=75&amp;fit=max" alt="&quot;Librairie Expérience&quot; cover " width="680" height="500"/></div><noscript><source type="image/webp" media="(max-width: 767px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=300&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=600&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(max-width: 767px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=300&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 300w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=998,0,884,1474&amp;w=600&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 600w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 1441px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 1441px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/webp" media="(min-width: 768px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=webp&amp;q=72&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=webp&amp;q=72&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><source type="image/jpeg" media="(min-width: 768px)" srcSet="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max 680w, https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=1360&amp;h=1000&amp;fm=jpg&amp;q=75&amp;fit=max 1360w" sizes="(max-width: 767px) 300px, 680px"/><img src="https://cdn.sanity.io/images/6mijc31d/production/bc8746bf9e1b90430034367e551ec5e1138c712c-2880x1474.png?rect=438,0,2005,1474&amp;w=680&amp;h=500&amp;fm=jpg&amp;q=75&amp;fit=max" alt="&quot;Librairie Expérience&quot; cover " width="680" height="500" sizes="(max-width: 767px) 300px, 680px" decoding="async"/></noscript></picture></div><svg width="46" height="43" viewBox="0 0 46 43" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_139_0)"><path d="M22.9184 12.3202C22.8369 19.2453 28.5461 24.882 35.6418 24.8015H35.3156C28.383 24.882 22.8369 30.5187 22.9184 37.3633V37.2827C22.8369 30.4382 17.2092 24.9625 10.3581 24.882H10.2766C17.2092 24.8015 22.9184 19.2453 22.9184 12.3202Z" fill="white"></path><path d="M3.09927 23.5132C1.38651 23.2716 -0.244697 21.7417 -1.63438e-05 19.5675C0.0815439 18.7623 0.407785 18.3596 0.570906 17.4739L3.34396 17.5544C1.38651 17.5544 0.326225 18.4402 0.163104 19.5675C-0.0815766 21.2585 1.38651 22.2248 3.2624 22.4664C5.13828 22.708 6.68793 22.0638 6.93261 20.4533C7.09573 19.3259 6.60637 18.2791 5.54608 17.7154C6.93261 18.3596 7.17729 19.648 7.09573 20.4533C6.85105 22.6274 4.8936 23.6742 3.09927 23.5132Z" fill="white"></path><path d="M7.50351 17.6347C7.74819 16.9906 7.25883 16.749 4.81202 15.4606C2.36521 14.1722 1.87585 13.9306 1.46805 14.4943L2.36521 12.8033C2.36521 13.2864 2.77301 13.4475 5.21982 14.7359C7.34039 15.8632 8.07443 16.2658 8.64535 15.219C9.46096 13.6891 8.56379 12.4812 7.66663 11.7565L9.7872 13.4475L7.50351 17.6347Z" fill="white"></path><path d="M10.2766 12.9644C10.4397 12.5618 10.0319 12.2397 7.99288 10.3876C5.95388 8.53558 5.62764 8.21348 5.13828 8.45505L6.5248 7.00562C6.117 7.56929 6.5248 7.97191 8.56381 9.74344C10.6028 11.5955 11.0922 11.9176 11.5815 11.515L10.2766 12.9644Z" fill="white"></path><path d="M9.78721 8.29401C8.80848 6.84457 8.97161 4.58989 10.8475 3.46255C11.5 3.05993 12.0709 2.9794 12.8049 2.57678L14.5177 4.67042C13.2943 3.14045 11.9078 2.9794 10.9291 3.54307C9.46097 4.42884 9.70565 6.20038 10.6844 7.73034C11.6631 9.2603 13.2127 10.1461 14.5993 9.17978C15.4964 8.61611 16.0673 7.56929 15.8227 6.44195C16.2305 7.89139 15.3333 8.93821 14.6808 9.34083C12.8049 10.6292 10.7659 9.82397 9.78721 8.29401Z" fill="white"></path><path d="M17.1276 7.81086C17.7801 7.56929 17.6986 7.08614 17.2092 4.34831C16.7198 1.61049 16.5567 1.12734 15.9042 1.12734L17.8617 0.805243C17.4539 1.04682 17.5354 1.52996 18.1064 4.18727C18.5957 6.84457 18.7588 7.40824 19.1666 7.40824L17.1276 7.81086ZM21.3688 7.00562C19.5744 5.47566 19.0851 4.99251 18.1064 4.10674C19.0035 2.41573 19.5744 1.61049 20.4716 0.322097L22.1028 0C20.7979 0.322097 19.7376 1.52996 18.6773 3.38202C19.8191 4.42884 20.2269 4.83146 21.1241 5.47566C21.8581 6.03933 23 6.76405 24.0603 6.52247L21.3688 7.00562Z" fill="white"></path><path d="M31.5638 9.09914L29.6879 8.37442C30.3404 8.53547 30.5851 8.05232 31.5638 5.47554L28.1383 4.18715C27.1596 6.76393 26.9964 7.24708 27.5674 7.56917L25.6915 6.84446C26.1808 6.84446 26.2624 6.36131 27.3227 3.78453C28.3014 1.20775 28.4645 0.80513 28.1383 0.483032L30.0142 1.20775C29.3617 1.0467 29.117 1.52985 28.2198 4.0261L31.6454 5.31449C32.6241 2.81824 32.7057 2.33509 32.1347 2.01299L34.0106 2.73771C33.5213 2.73771 33.3581 3.22086 32.3794 5.79764C31.4007 8.37442 31.2376 8.85756 31.5638 9.09914Z" fill="white"></path><path d="M35.1525 7.73038C37.0283 5.71727 37.4361 5.31465 36.9468 4.75098L40.2092 7.8109L39.0674 9.42139C39.8014 8.29405 39.4752 7.32776 38.578 6.44199L38.0886 6.03937C37.6808 6.36146 37.0283 6.92513 35.8865 8.133L36.7837 9.01877C37.3546 9.50191 37.9255 9.26034 38.6596 8.53562L36.3759 10.9514C37.1099 10.2266 37.1915 9.58244 36.7021 9.09929L35.8049 8.21352C34.2553 9.82401 33.8475 10.4682 33.6844 10.7903L33.9291 11.0319C35.3156 12.3203 36.539 12.4008 37.6808 11.4345L35.8865 13.045L32.2979 9.74349C32.7872 10.1461 33.195 9.74349 35.1525 7.73038Z" fill="white"></path><path d="M36.2943 13.6891C36.7021 14.2528 37.1915 14.0112 39.7198 12.8033C42.2482 11.5955 42.7376 11.3539 42.4929 10.7097L43.6347 13.1254C44.2872 14.4944 43.8794 15.6217 43.0638 16.0243C42.0035 16.5075 40.7801 15.8633 40.2908 14.7359C40.617 15.3801 40.4539 16.2659 40.1276 16.8296C39.1489 18.6816 38.9042 18.8427 39.5567 20.2116L38.3333 17.7153C39.5567 16.1854 40.2908 14.7359 39.883 13.8502C40.5354 15.058 41.5957 15.5412 42.7376 14.9775C43.4716 14.5749 43.961 13.7696 43.4716 12.8033C43.3085 12.5618 43.1454 12.3202 42.9823 12.2397C42.7376 12.3202 41.7589 12.7228 41.1064 13.0449L40.1276 13.5281C37.5993 14.7359 37.1099 15.058 37.5177 16.0243L36.2943 13.6891Z" fill="white"></path><path d="M42.2482 19.6479C45.0213 19.4064 45.5922 19.3258 45.5922 18.6816L46 23.1105L44.0425 23.5936C45.3475 23.2715 45.7553 22.3052 45.6737 21.0168V20.3727C45.1844 20.2921 44.2872 20.3727 42.5745 20.4532L42.656 21.7416C42.7376 22.4663 43.3085 22.7079 44.3688 22.6273L41.0248 22.9494C42.0851 22.8689 42.5745 22.4663 42.4929 21.8221L42.4113 20.5337C40.1276 20.6947 39.3936 20.9363 39.1489 21.0168V21.3389C39.312 23.191 40.2092 24.0768 41.5957 24.1573H39.1489L38.7411 19.3258C38.9858 19.97 39.5567 19.8895 42.2482 19.6479Z" fill="white"></path><path d="M42.2482 27.5394C40.1276 36.1555 32.2978 42.5975 22.9184 42.5975C13.539 42.5975 5.70919 36.1555 3.58862 27.5394H3.18082C5.30138 36.3971 13.3759 43.0001 22.9184 43.0001C32.461 43.0001 40.5354 36.3971 42.656 27.5394H42.2482Z" fill="white"></path></g><defs><clipPath id="clip0_139_0"><rect width="46" height="43" fill="white"></rect></clipPath></defs></svg></a></div></div></section><!--astro:end--></astro-island><!---Managfe Citation --><section class="_root_1it78_9" id="prices"><h2 class="do-text-xl">Three ways to work together</h2><p class="_do_intro_1it78_32">Three ways into one system. I engineer my design decisions and design my engineering ones: identity becomes tokens, tokens become components, and every engagement ends with something you can check — a score, a report, a codebase you can read.</p><ul class="_do_grid_1it78_39"><div class="_root_f4gyq_10"><div class="_do_tag_f4gyq_25"><div class="_do_tag_1f3yp_9 undefined"><p class="do-text-s">4<!-- --> <!-- -->left</p></div></div><h3 class="_do_name_f4gyq_30">Design Engineering Audit</h3><div class="_do_prices_f4gyq_47"><p class="_do_price_label_f4gyq_50">Starting at</p><p class="_do_price_main_f4gyq_57">$<!-- -->2,500</p><p class="_do_price_meta_f4gyq_82">≈ €<!-- -->2,300<!-- --> · 5 business days</p></div><p class="_do_who_f4gyq_87">For teams watching mobile users drop off — or agencies who need an expert audit before pitching a rebuild.</p><div class="_do_block_f4gyq_107"><p class="_do_block_title_f4gyq_112">What&#x27;s included</p><ul><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Performance teardown</strong><span>Core Web Vitals, bundle bloat, LCP waterfall</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Accessibility snapshot</strong><span>WCAG 2.2 AA gap list + APCA contrast scan</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Front-end architecture and code-quality review</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Visual identity and design-system consistency report</strong><span>tokens, type, color, motion</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>1 production-ready fix, deployed to a live Vercel preview</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Prioritized roadmap</strong><span>every fix ranked by impact/effort, each with a cost estimate</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Flat fee, 100% upfront</strong></p></li></ul></div><div class="_do_block_f4gyq_107"><p class="_do_block_title_f4gyq_112">Not included</p><ul class="_do_exclusions_f4gyq_148"><li>Full rebuilds</li><li>Design work beyond the fix</li><li>Ongoing maintenance</li></ul></div><div class="_do_cta_f4gyq_160"><a class="_root_lopad_9" href="mailto:contact@donaelwalter.com">Get in Touch</a></div></div><div class="_root_f4gyq_10"><div class="_do_tag_f4gyq_25"><div class="_do_tag_1f3yp_9 undefined"><p class="do-text-s">2<!-- --> <!-- -->left</p></div></div><h3 class="_do_name_f4gyq_30">Core Experience &amp; Launch Sprint</h3><div class="_do_prices_f4gyq_47"><p class="_do_price_label_f4gyq_50">Starting at</p><p class="_do_price_main_f4gyq_57">$<!-- -->7,000</p><p class="_do_price_meta_f4gyq_82">≈ €<!-- -->6,400<!-- --> · 3–6 weeks</p></div><p class="_do_who_f4gyq_87">For 0→1 launches — identity, interface, and build from one hand — and for agencies handing over a complete front-end.</p><div class="_do_block_f4gyq_107"><p class="_do_block_title_f4gyq_112">What&#x27;s included</p><ul><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Visual identity when you need one</strong><span>logo system, type, color, art direction</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Interface design in Figma</strong><span>layouts, components, states</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>W3C DTCG token system</strong><span>identity → Tailwind v4 @theme</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>5–8 production surfaces, Next.js App Router + TypeScript</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Motion and micro-interactions (Framer Motion / GSAP)</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Guarantee</strong><span>INP under 35ms, CLS 0.000, WCAG 2.2 AA</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Fixed price, defined done · handoff with Figma, repo, Storybook, Loom</strong></p></li></ul></div><div class="_do_block_f4gyq_107"><p class="_do_block_title_f4gyq_112">Not included</p><ul class="_do_exclusions_f4gyq_148"><li>Backend development</li><li>Copywriting and content production</li><li>Post-launch maintenance</li></ul></div><div class="_do_cta_f4gyq_160"><a class="_root_lopad_9" href="mailto:contact@donaelwalter.com">Get in Touch</a></div></div><div class="_root_f4gyq_10"><div class="_do_tag_f4gyq_25"><div class="_do_tag_1f3yp_9 undefined"><p class="do-text-s">2<!-- --> <!-- -->spots left</p></div></div><h3 class="_do_name_f4gyq_30">Design &amp; Engineering Retainer</h3><div class="_do_prices_f4gyq_47"><p class="_do_price_label_f4gyq_50">Starting at</p><p class="_do_price_main_f4gyq_57">$<!-- -->5,000<span class="_do_price_unit_f4gyq_76"> / month</span></p><p class="_do_price_meta_f4gyq_82">≈ €<!-- -->4,600<!-- --> · Monthly · cancel anytime</p></div><p class="_do_who_f4gyq_87">For agencies at capacity, and product teams shipping faster than they can polish.</p><div class="_do_block_f4gyq_107"><p class="_do_block_title_f4gyq_112">What&#x27;s included</p><ul><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Reserved monthly capacity</strong><span>identity refreshes, interface design, UI sanding, micro-interactions, new modules — a bucket, not hours</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Async request queue (Linear/Slack), one active task at a time</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Monthly performance and accessibility regression check, with report</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>AI governance</strong><span>AGENTS.md + SKILL.md bound to your tokens and a11y rules</span></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Async QA review of AI-generated code before it ships · priority response on business days</strong></p></li><li class="_do_feature_f4gyq_125"><svg class="_do_check_f4gyq_130" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#42FF00" opacity="0.16"></circle><path d="M4.5 8.4L7 10.8L11.6 5.4" stroke="#42FF00" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><p><strong>Monthly auto-pay · unused capacity expires each cycle</strong></p></li></ul></div><div class="_do_block_f4gyq_107"><p class="_do_block_title_f4gyq_112">Not included</p><ul class="_do_exclusions_f4gyq_148"><li>Full builds (that&#x27;s the sprint)</li><li>Guaranteed response outside business hours</li><li>Rollover of unused capacity</li></ul></div><div class="_do_cta_f4gyq_160"><a class="_root_lopad_9" href="mailto:contact@donaelwalter.com">Get in Touch</a></div></div><div class="_root_f4gyq_10 _do_custom_f4gyq_167"><h3>CUSTOM</h3><p>Neither of these fits? Immersive builds, brand photography, or a specific need of your own — write to me. If it&#x27;s not my craft, I know people I trust.</p><div class="_do_cta_f4gyq_160"><a class="_root_lopad_9" href="mailto:contact@donaelwalter.com">Get in Touch</a></div></div></ul></section><!---Managfe Citation --><astro-island uid="ZY4A3V" prefix="r16" component-url="/src/components/organisms/Section/slices/FAQ/index.tsx" component-export="default" renderer-url="/node_modules/.vite/deps/@astrojs_react_client__js.js?v=1cfec9ef" props="{&quot;questions&quot;:[1,[[0,{&quot;_key&quot;:[0,&quot;53a9c2ccf4df&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;I deliver a unified hybrid workflow specializing in Premium Brand Identity, Advanced UI/UX Design, and High-End Web Development. My services range from visual identity design, complete design systems in Figma to creative frontend development and products interfaces development.&quot;],&quot;question_title&quot;:[0,&quot;What services do you offer as a Design Engineer?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;382b46b2fe6a&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;I have over multiple years of active design and development experience. My creative standards and technical execution are globally recognized by the industry, having earned 4× Awwwards Honors Mentions and 1× CSS Design Awards Site of the Day (SOTD).&quot;],&quot;question_title&quot;:[0,&quot;What is your professional experience and industry recognition?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;3f595e62bceb&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;Every partnership follows a secure, transparent phased process managed entirely via an exclusive Notion workspace or your own project management framework. We start with a Strategic Discovery Phase to map business goals, move into clean UI/UX Component Prototyping with restricted revision rounds, and finish with robust Production Engineering before secure asset handoff.&quot;],&quot;question_title&quot;:[0,&quot;What is your project development and design process?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;133712a3df6c&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;I operate as a true Design Engineer. Unlike pure visual designers, I bridge the gap between aesthetics and engineering. I design with full technical awareness of interactive web animations, performance optimization, clean React component structures, and headless CMS integrations, completely saving you from development friction.&quot;],&quot;question_title&quot;:[0,&quot;What sets your services apart from the others? &quot;]}],[0,{&quot;_key&quot;:[0,&quot;0cbc165a5eff&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;Yes. I partner with design agencies, software studios, and visionary brands across various luxury, technology, and commercial industries. My ideal partners are teams that value technical innovation, premium branding, and a high return on investment (ROI).&quot;],&quot;question_title&quot;:[0,&quot;Can you collaborate with agencies and clients across different niches?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;7f6bbb45f2e4&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;Absolutely. Web development is a core pillar of my services. I specialize in turning high-fidelity Figma layouts into rapid, SEO-optimized, immersive production websites using Next.js, React, Tailwind CSS, and custom Sanity CMS setups.&quot;],&quot;question_title&quot;:[0,&quot;Do you provide custom web development and CMS integration?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;6ba086eb098d&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;Deliverables are tailored for instant onboarding. Design systems are handed over in Figma with clean auto-layouts, scalable variables, and explicit style guides. For development, codebases are delivered as structured, documented, modular components via GitHub, and connected to user-friendly content architectures in Sanity CMS.&quot;],&quot;question_title&quot;:[0,&quot;How do you ensure delivered assets are ready for internal teams?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;4f919bf479f0&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;My latest award-winning projects, UI/UX breakdowns, and digital creative works are featured directly in this portfolio/site, illustrating my full design engineering capabilities.&quot;],&quot;question_title&quot;:[0,&quot;Where can I see case studies of your branding and web projects?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;c86254d889e2&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;Yes. While I build platforms to be fully autonomous, I offer premium ongoing partnership retainers for creative agencies and brands requiring consistent design engineering support, technical oversight, and brand consistency management.&quot;],&quot;question_title&quot;:[0,&quot;Do you offer post-project support or recurring retainers?&quot;]}],[0,{&quot;_key&quot;:[0,&quot;d5efd800cf7a&quot;],&quot;_type&quot;:[0,&quot;question&quot;],&quot;question_answer&quot;:[0,&quot;You can instantly lock in my upcoming availability by reaching out directly via email at contact@donaelwalter.com or by clicking any \&quot;Get in Touch\&quot; action button to schedule a discovery brief.&quot;],&quot;question_title&quot;:[0,&quot;How can we book a project or start an agency partnership?&quot;]}]]],&quot;data-astro-cid-lb36icps&quot;:[0,true]}" ssr client="load" before-hydration-url="/@id/astro:scripts/before-hydration.js" opts="{&quot;name&quot;:&quot;FAQ&quot;,&quot;value&quot;:true}" server-render-time="17.981041999999434" await-children><section class="_root_1vi63_9"><h2 class="do-text-l">FAQ</h2><ul><li><details><summary><h3 class="do-text-default">What services do you offer as a Design Engineer?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>I deliver a unified hybrid workflow specializing in Premium Brand Identity, Advanced UI/UX Design, and High-End Web Development. My services range from visual identity design, complete design systems in Figma to creative frontend development and products interfaces development.</p></div></details></li><li><details><summary><h3 class="do-text-default">What is your professional experience and industry recognition?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>I have over multiple years of active design and development experience. My creative standards and technical execution are globally recognized by the industry, having earned 4× Awwwards Honors Mentions and 1× CSS Design Awards Site of the Day (SOTD).</p></div></details></li><li><details><summary><h3 class="do-text-default">What is your project development and design process?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>Every partnership follows a secure, transparent phased process managed entirely via an exclusive Notion workspace or your own project management framework. We start with a Strategic Discovery Phase to map business goals, move into clean UI/UX Component Prototyping with restricted revision rounds, and finish with robust Production Engineering before secure asset handoff.</p></div></details></li><li><details><summary><h3 class="do-text-default">What sets your services apart from the others? </h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>I operate as a true Design Engineer. Unlike pure visual designers, I bridge the gap between aesthetics and engineering. I design with full technical awareness of interactive web animations, performance optimization, clean React component structures, and headless CMS integrations, completely saving you from development friction.</p></div></details></li><li><details><summary><h3 class="do-text-default">Can you collaborate with agencies and clients across different niches?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>Yes. I partner with design agencies, software studios, and visionary brands across various luxury, technology, and commercial industries. My ideal partners are teams that value technical innovation, premium branding, and a high return on investment (ROI).</p></div></details></li><li><details><summary><h3 class="do-text-default">Do you provide custom web development and CMS integration?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>Absolutely. Web development is a core pillar of my services. I specialize in turning high-fidelity Figma layouts into rapid, SEO-optimized, immersive production websites using Next.js, React, Tailwind CSS, and custom Sanity CMS setups.</p></div></details></li><li><details><summary><h3 class="do-text-default">How do you ensure delivered assets are ready for internal teams?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>Deliverables are tailored for instant onboarding. Design systems are handed over in Figma with clean auto-layouts, scalable variables, and explicit style guides. For development, codebases are delivered as structured, documented, modular components via GitHub, and connected to user-friendly content architectures in Sanity CMS.</p></div></details></li><li><details><summary><h3 class="do-text-default">Where can I see case studies of your branding and web projects?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>My latest award-winning projects, UI/UX breakdowns, and digital creative works are featured directly in this portfolio/site, illustrating my full design engineering capabilities.</p></div></details></li><li><details><summary><h3 class="do-text-default">Do you offer post-project support or recurring retainers?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>Yes. While I build platforms to be fully autonomous, I offer premium ongoing partnership retainers for creative agencies and brands requiring consistent design engineering support, technical oversight, and brand consistency management.</p></div></details></li><li><details><summary><h3 class="do-text-default">How can we book a project or start an agency partnership?</h3> <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 16H32M16 0L16 32" stroke="white"></path></svg></summary><div><p>You can instantly lock in my upcoming availability by reaching out directly via email at contact@donaelwalter.com or by clicking any &quot;Get in Touch&quot; action button to schedule a discovery brief.</p></div></details></li></ul></section><!--astro:end--></astro-island><p></p> </section> <section class="do_landing_cta" data-astro-cid-loqkaeq5> <h2 class="do_landing_cta-title" data-astro-cid-loqkaeq5>Want to book a call?</h2> <div data-astro-cid-loqkaeq5> <p data-astro-cid-loqkaeq5>
+I'm a design engineer &amp; creative developer blending branding, design, and code into one workflow.
+                Let's talk about your project and see how I can help, no strings attached.
+Currently available for freelance projects — based in Lyon, France, working remotely worldwide. </p> <div data-astro-cid-loqkaeq5> <a class="_root_lopad_9" href="mailto:contact@donaelwalter.com?subject=Book%20a%20call">
+Get in Touch
+</a> </div> </div> </section>  </main> <footer class="_do_footer_17jvm_23"><div class="_hero_17jvm_102"><div class="_hero_l_17jvm_110"><p class="_eyebrow_17jvm_41">Design engineer based in Lyon, France</p><p class="_display_17jvm_55">From brief<br/>to production <svg class="_star_accent_17jvm_91" viewBox="0 0 57 57" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21.9293 12.8376C21.7878 24.8768 31.6913 34.676 44 34.536H43.4341C31.4084 34.676 21.7878 44.4753 21.9293 56.3744V56.2344C21.7878 44.3353 12.0257 34.816 0.141478 34.676H0C12.0257 34.536 21.9293 24.8768 21.9293 12.8376Z" fill="currentColor"></path><path d="M43.9582 0C43.8746 7.11402 49.7267 12.9045 57 12.8218H56.6656C49.5595 12.9045 43.8746 18.695 43.9582 25.7263V25.6436C43.8746 18.6123 38.1061 12.9872 31.0836 12.9045H31C38.1061 12.8218 43.9582 7.11402 43.9582 0Z" fill="currentColor"></path></svg></p></div><div class="_hero_r_17jvm_116"><p class="_muted_17jvm_83">Available for new projects — Q1 2027.<br/>Remote-first, worldwide.</p><div class="_btn_accent_17jvm_146"><a class="_root_lopad_9" href="mailto:contact@donaelwalter.com">Get in Touch</a></div></div></div><div class="_ruler_17jvm_165"></div><nav class="_cols_17jvm_199" aria-label="Footer"><div><p class="_eyebrow_17jvm_41">Sitemap</p><a href="/">Home</a><a href="/projects">Projects</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/overflow-design-build-partner">Prices</a></div><div><p class="_eyebrow_17jvm_41">Socials</p><a href="https://www.instagram.com/walt_dona/" target="_blank" rel="noreferrer">Instagram</a><a href="https://github.com/Donawalt" target="_blank" rel="noreferrer">GitHub</a><a href="https://dribbble.com/donaelwalter" target="_blank" rel="noreferrer">Dribbble</a><a href="https://www.linkedin.com/in/dona%C3%ABl-walter/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.sanity.io/exchange/community/donael-walter" target="_blank" rel="noreferrer">Sanity Community</a></div><div><p class="_eyebrow_17jvm_41">Contact</p><p>Lyon, France — CET</p><a href="mailto:contact@donaelwalter.com">Send a message</a></div><div><p class="_eyebrow_17jvm_41">Now</p><p>Booking Q1 2027</p><p>Open to senior IC roles</p><p>Freelance &amp; contract</p></div></nav><div class="_bottom_17jvm_238"><p>© <!-- -->2026<!-- --> <!-- -->Donaël Walter</p><p>Built with <a href="https://astro.build/" target="_blank">Astro</a> + <a href="https://www.sanity.io/" target="blank">Sanity</a></p><a href="#top">Back to top ↑</a></div></footer> <astro-island uid="ZUxGAQ" prefix="r12" component-url="/src/components/atoms/NoiseCanvas/index..tsx" component-export="default" renderer-url="/node_modules/.vite/deps/@astrojs_react_client__js.js?v=1cfec9ef" props="{}" ssr client="load" before-hydration-url="/@id/astro:scripts/before-hydration.js" opts="{&quot;name&quot;:&quot;NoiseCanvas&quot;,&quot;value&quot;:true}" server-render-time="14.511500000022352" await-children><canvas class="_noise_1sdv1_9" id="noise"></canvas><!--astro:end--></astro-island> <svg class="hidden" style="visibility:hidden;display:none"> <defs> <filter id="filter-2"> <feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="20" result="warp"></feTurbulence> <feOffset dx="0" dy="1" result="warpOffset"></feOffset> <feDisplacementMap xChannelSelector="R" yChannelSelector="G" scale="200" in="SourceGraphic" in2="warpOffset"></feDisplacementMap> </filter> <filter id="filter-3"> <feTurbulence type="fractalNoise" baseFrequency="1" numOctaves="20" result="warp"> <animate attributeName="baseFrequency" from="0.8" to="1" dur="0.125s" repeatCount="indefinite"></animate> </feTurbulence> <feOffset dx="0" dy="1" result="warpOffset"></feOffset> <feDisplacementMap xChannelSelector="R" yChannelSelector="G" scale="200" in="SourceGraphic" in2="warpOffset"></feDisplacementMap> <feMorphology operator="dilate" radius="1"></feMorphology> </filter> </defs> </svg> </body>  </html> 

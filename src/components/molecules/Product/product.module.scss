@@ -1,109 +1,177 @@
 .root {
+    position: relative;
     display: flex;
-    padding: 32px 16px;
+    padding: 16px 20px 20px;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    align-items: stretch;
     //
     border-radius: 16px;
     border: 1px solid #3A3A3A;
     height: 100%;
 
-    .do_tag {
-        align-self: self-end;
+    @include mq('tablet', min) {
+        padding: 16px 28px 24px;
     }
 
-    .do_prices {
-        .do_price_main {
-            font-size: 40px;
-            font-weight: 400;
-            font-style: normal;
-            line-height: normal;
-        }
+    .do_tag {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+    }
 
-        .do_price_approx {
-            font-size: 24px;
-            opacity: 0.7;
-        }
+    // Eyebrow — the name steps back, the price is the hero of the card
+    .do_name {
+        margin-top: 4px;
+        text-transform: uppercase;
+        text-align: left;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.14em;
+        line-height: 1.5;
+        opacity: 1;
+        padding-right: 96px; // stay clear of the tag
 
-        .do_timeline {
+        @include mq('tablet', min) {
             margin-top: 8px;
-            font-size: 14px;
+            font-size: 13px;
+        }
+    }
+
+    // Price hero
+    .do_prices {
+        margin-top: 12px;
+
+        .do_price_label {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            opacity: 0.45;
+        }
+
+        .do_price_main {
+            margin-top: 6px;
+            font-family: 'scillaregular', 'Times New Roman', Times, serif;
+            font-size: 38px;
+            line-height: 1;
+
+            @include interpolate(font-size, map-get($breakpoints, "tablet"), map-get($breakpoints, "desktop"), 38px, 48px);
+        }
+
+        .do_price_unit {
+            font-family: "Jost*";
+            font-size: 13px;
+            letter-spacing: 0.02em;
             opacity: 0.6;
         }
-    }
 
-    .do_who {
-        margin-top: 8px;
-        font-size: 15px;
-        line-height: 1.5;
-        opacity: 0.7;
-        max-width: 42ch;
-    }
-
-    .do_exclusions {
-        margin-top: auto;
-        padding-top: 16px;
-
-        .do_exclusions_title {
-            text-transform: uppercase;
-            font-size: 12px;
-            letter-spacing: 0.08em;
+        .do_price_meta {
+            margin-top: 8px;
+            font-size: 13px;
             opacity: 0.5;
+        }
+    }
+
+    // One-line positioning statement, set in italic serif like a subtitle
+    .do_who {
+        margin-top: 16px;
+        //font-family: 'scillaregular_italic', 'Times New Roman', Times, serif;
+        font-size: 16px;
+        line-height: 1.5;
+        opacity: 0.75;
+
+        @include interpolate(font-size, map-get($breakpoints, "tablet"), map-get($breakpoints, "desktop"), 16px, 19px);
+    }
+
+    // Structured blocks: hairline divider + micro label
+    .do_block {
+        margin-top: 20px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+        .do_block_title {
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            opacity: 0.45;
         }
 
         ul {
-            margin-top: 8px;
-            margin-bottom: 0;
+            margin-top: 12px;
 
-            li {
-                display: flex;
-                align-items: flex-start;
-                gap: 8px;
-                font-size: 14px;
-                opacity: 0.6;
-
-                &::before {
-                    content: "—";
-                    flex-shrink: 0;
-                }
+            li + li {
+                margin-top: 10px;
             }
         }
     }
 
-    h3 {
-        text-transform: uppercase;
-        text-align: left;
-        margin-top: 16px;
-    }
+    // Feature = mini-title + quiet detail, split from the "Lead-in: detail" copy
+    .do_feature {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
 
-    ul {
-        @include interpolate(margin-top, map-get($breakpoints, "tablet"), map-get($breakpoints, "desktop"), 16px, 32px);
-        @include interpolate(margin-bottom, map-get($breakpoints, "tablet"), map-get($breakpoints, "desktop"), 16px, 32px);
-
-        li {
-            display: flex;
-            align-items: center;
+        .do_check {
+            flex-shrink: 0;
+            margin-top: -2px;
         }
-    }
-  button,a {
-            @include mq('tablet', min) {
-                width: fit-content;
+
+        p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        strong {
+            display: block;
+            font-weight: 500;
+            opacity: 0.95;
+
+            & + span {
+                display: block;
+                margin-top: 1px;
+                opacity: 0.55;
             }
-
-            margin: auto;
         }
+    }
+
+    .do_exclusions {
+        margin-top: 10px;
+        font-size: 13px;
+        line-height: 1.5;
+        opacity: 0.5;
+    }
+
+    // CTA pinned to the bottom, full width
+    .do_cta {
+        margin-top: auto;
+        padding-top: 24px;
+
+        button, a {
+            width: 100%;
+        }
+    }
+
     &.do_custom {
         justify-content: center;
         align-items: center;
 
-      
+        h3 {
+            margin-top: 0;
+        }
 
         &>p {
+            margin-top: 16px;
             text-align: center;
 
             @include mq('tablet', min) {
                 max-width: 25vw;
+            }
+        }
+
+        .do_cta {
+            @include mq('tablet', min) {
+                width: fit-content;
             }
         }
 
