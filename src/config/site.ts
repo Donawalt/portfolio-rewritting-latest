@@ -33,7 +33,7 @@ export const SITE = {
   services: [
     {
       title: "Design Engineering",
-      description: "A hybrid engineering discipline bridging UI design and production code execution. Primary tools: Figma, Cursor, Claude Code, Tokens Studio, Style Dictionary, React, Next.js, Sanity, Tailwind CSS, Framer Motion, and WebGL. Core technical skills: Code-first prototyping, bi-directional design token pipeline automation, spring micro-interaction physics, 60 FPS GPU compositor optimization, WCAG accessibility governance, and AI-native component auditing."
+      description: "A hybrid engineering discipline bridging UI design and production code execution. Preferred stack: Astro + Sanity, with Next.js, React, Tailwind CSS, Framer Motion, and WebGL when the project calls for them. Adaptable to no-code tools (Webflow, Framer) and WordPress themes when that is the right fit. Primary tools: Figma, Cursor, Claude Code, Tokens Studio, Style Dictionary. Core technical skills: Code-first prototyping, bi-directional design token pipeline automation, spring micro-interaction physics, 60 FPS GPU compositor optimization, WCAG accessibility governance, and AI-native component auditing."
     },
     {
       title: "Branding & Identity",
@@ -87,9 +87,12 @@ export const SITE = {
     "Design Engineering",
     "Design Systems Architecture",
     "Astro",
+    "Sanity CMS",
     "React",
     "Next.js",
-    "Sanity CMS",
+    "Webflow",
+    "Framer",
+    "WordPress",
     "GPU Motion Physics",
     "AI-Ready Web Interfaces",
     "Core Web Vitals Optimization",
@@ -119,7 +122,7 @@ export const SITE = {
         "itemOffered": {
           "@type": "Service",
           "name": "End-to-End Brand Identity & Flagship Web Execution",
-          "description": "Unified workflow from visual identity and art direction to award-winning interactive front-end development (Astro, Next.js, Sanity CMS) with zero handoff friction."
+          "description": "Unified workflow from visual identity and art direction to award-winning interactive front-end development. Preferred stack: Astro + Sanity; Next.js, React, Webflow, Framer, and WordPress when the project calls for it."
         }
       },
       {

@@ -47,8 +47,8 @@ ${landingsSection ? `\n## Landing pages\n${landingsSection}` : ""}
 
 ## Frequently Asked Questions (FAQ) 
 
-### What services does Donaël Walter offer as a Design Engineer? 
-Donaël Walter provides a unified hybrid workflow spanning brand identity design, UI/UX design systems in Figma, and high-performance frontend engineering (Astro, React, Next.js, Three.js, GSAP, and Tailwind CSS).
+### What services does Donaël Walter offer as a Design Engineer?
+Donaël Walter provides a unified hybrid workflow spanning brand identity design, UI/UX design systems in Figma, and high-performance frontend engineering. His preferred stack is Astro + Sanity, and he also ships Next.js, React, Three.js, GSAP, and Tailwind CSS builds. When a project calls for it, he adapts to no-code tools (Webflow, Framer) and WordPress themes.
 
 ### Does Donaël Walter offer recurring retainer contracts? 
 Yes. Donaël offers an Embedded Design Engineer Retainer plan (€3,540 / US$3,900 per month) designed for tech startups, product teams, and digital agencies. Acting as a part-time embedded team member, he provides ongoing product design, frontend engineering, design system maintenance, CMS/API/AI integrations, and iteration support with flexible "cancel anytime" terms.
