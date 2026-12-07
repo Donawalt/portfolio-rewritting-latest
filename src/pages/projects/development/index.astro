@@ -6,9 +6,10 @@ import { getProjects } from "../../../assets/scripts/utils/api/data";
 //
 import Heading from '../../../components/molecules/Heading';
 import ProjectList from '../../../components/molecules/ProjectList'
+import CtaBand from '../../../components/molecules/CtaBand/index.astro'
 
 let allProjects = await getProjects();
-allProjects = allProjects.filter(el => el.category === 'development')
+allProjects = allProjects.filter((el: { category: string; }) => el.category === 'development')
 import OG_IMAGE from "@/assets/images/layout/og/OG_IMAGE_DEVELOPMENT_PROJECTS.jpg";
 
 import { canonical, pageTitle, personWebsiteGraph } from "@/config/site";
@@ -36,6 +37,7 @@ const developmentJsonLd = {
             <p>Web development projects selection</p>
         </Heading>
         <ProjectList projects={allProjects} client:load/>
+        <CtaBand title="Like what you see?" text="Tell me what you're building." />
 	</Layout>
 </SEO>
 

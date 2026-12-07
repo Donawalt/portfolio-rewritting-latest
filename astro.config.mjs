@@ -15,9 +15,18 @@ const pathSrc = path.resolve(__dirname, "./src").replace(/\\/g, "/");
 // https://astro.build/config
 export default defineConfig({
   integrations: [react(), sitemap({
-    lastmod: new Date(),
-    changefreq: "weekly",
-    priority: 0.7,
+    // Per-URL priority/changefreq instead of a flat 0.7 + build-date lastmod,
+    // so unchanged pages aren't re-crawled on every deploy.
+    serialize(item) {
+      // Pages are emitted as directory indexes, so normalize the trailing slash.
+      const path = new URL(item.url).pathname.replace(/\/$/, "") || "/";
+      // Must spread `item` — the returned object replaces the entry entirely.
+      if (path === "/") return { ...item, changefreq: "weekly", priority: 1.0 };
+      if (path.startsWith("/projects/")) return { ...item, changefreq: "weekly", priority: 0.9 };
+      if (path.startsWith("/blog")) return { ...item, changefreq: "weekly", priority: 0.8 };
+      if (path === "/about" || path === "/craft") return { ...item, changefreq: "monthly", priority: 0.8 };
+      return { ...item, changefreq: "monthly", priority: 0.7 };
+    },
   })],
   vite: {
     resolve: {

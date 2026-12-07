@@ -1,6 +1,6 @@
 import React from 'react';
 import Style from './style.module.scss';
-import { SOCIALS, SITE } from '../../../config/site';
+import { SOCIALS, SITE, BOOKING_URI } from '../../../config/site';
 import Button from '@/components/atoms/Button';
 
 const social = (name: string) => SOCIALS.find((s) => s.name === name)?.url ?? "#";
@@ -36,7 +36,7 @@ const Footer = () => {
                 <div className={Style.hero_r}>
                     <p className={Style.muted}>Available for new projects — Q1 2027.<br />Remote-first, worldwide.</p>
                     <div className={Style.btn_accent}>
-                        <Button  type="link" href={`mailto:${SITE.email}`}>
+                        <Button  type="link" href={BOOKING_URI} data-umami-event="cta-book-a-call">
 							Get in Touch
 						</Button> 
                     </div>
@@ -60,10 +60,13 @@ const Footer = () => {
                     <a href={social("Dribbble")} target="_blank" rel="noreferrer">Dribbble</a>
                     <a href={social("LinkedIn")} target="_blank" rel="noreferrer">LinkedIn</a>
                     <a href={social("Sanity")} target="_blank" rel="noreferrer">Sanity Community</a>
+                    <a href={social("Behance")} target="_blank" rel="noreferrer">Behance</a>
+                    <a href={social("Awwwards")} target="_blank" rel="noreferrer">Awwwards</a>
+                    <a href={social("X / Twitter")} target="_blank" rel="noreferrer">X / Twitter</a>
                 </FooterCol>
                 <FooterCol label="Contact">
                     <p>Lyon, France — CET</p>
-                    <a href={`mailto:${SITE.email}`}>Send a message</a>
+                    <a href={BOOKING_URI} data-umami-event="cta-book-a-call">Send a message</a>
                 </FooterCol>
                 <FooterCol label="Now">
                     <p>Booking Q1 2027</p>

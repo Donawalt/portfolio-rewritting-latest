@@ -5,6 +5,7 @@ export async function GET() {
   const body = [
     "User-agent: *",
     "Allow: /",
+    "Disallow: /api/",
     "",
     "# AI bots — explicitly allowed",
     aiBots,

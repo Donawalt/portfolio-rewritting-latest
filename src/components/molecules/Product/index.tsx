@@ -1,4 +1,5 @@
 import Button from '../../atoms/Button/index';
+import { bookingUri } from '../../../config/site';
 import Tag from '../../atoms/Tag/index.';
 import Style from './product.module.scss';
 
@@ -49,7 +50,7 @@ const Custom = ({ content }) => {
         <h3>CUSTOM</h3>
         <p>{content}</p>
         <div className={Style["do_cta"]}>
-            <Button type="link" href="mailto:contact@donaelwalter.com">Get in Touch</Button>
+            <Button type="link" href={bookingUri("Quote: Custom project")} data-umami-event="cta-quote">Get in Touch</Button>
         </div>
     </div>
 }
@@ -117,7 +118,7 @@ const Product = (props: { type: 'retainer' | 'physical' | 'digital' | 'offers' |
             )}
 
             <div className={Style["do_cta"]}>
-                <Button type="link" href="mailto:contact@donaelwalter.com">Get in Touch</Button>
+                <Button type="link" href={bookingUri(`Quote: ${name}`)} data-umami-event="cta-quote">Get in Touch</Button>
             </div>
         </div>
     )

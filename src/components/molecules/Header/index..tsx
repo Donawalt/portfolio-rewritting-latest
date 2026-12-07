@@ -4,7 +4,7 @@
 import Style from './style.module.scss';
 import Logo from '../../atoms/Logo/index.';
 import { useId, useState } from 'react';
-import { SOCIALS } from '../../../config/site';
+import { SOCIALS, BOOKING_URI } from '../../../config/site';
 
 const RMenu = [
   // set Prices , Portfolio , Blog , About , 
@@ -20,6 +20,11 @@ const RMenu = [
   {
     name: 'Prices',
     link: '/overflow-design-build-partner/'
+  },
+  {
+    name: 'Book a call',
+    link: BOOKING_URI,
+    cta: true
   }
 
 ]
@@ -92,8 +97,13 @@ const mobileMenu = [
         name: "About",
         link: "/about"
       }, 
-      {name: "Prices", 
+      {name: "Prices",
         link: "/overflow-design-build-partner/"
+      },
+      {
+        name: "Book a call",
+        link: BOOKING_URI,
+        cta: true
       }
     ]
   },
@@ -110,6 +120,7 @@ interface MenuItem {
   name: string;
   link?: string;
   subField?: MenuItem[];
+  cta?: boolean;
 }
 
 const NavItem = ({ item }: { item: MenuItem }) => {
@@ -126,7 +137,8 @@ const NavItem = ({ item }: { item: MenuItem }) => {
         <a
           href={item.link}
           target={item.link.includes('https') ? '_blank' : '_self'}
-          className='do-text-xs'
+          className={item.cta ? `do-text-xs ${Style.do_header_cta}` : 'do-text-xs'}
+          data-umami-event={item.cta ? 'cta-book-a-call' : undefined}
         >
           {item.name}
         </a>

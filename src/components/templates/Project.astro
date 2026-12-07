@@ -1,6 +1,7 @@
 ---
 import Tag from "../atoms/Tag/index.";
 import Heading from "../molecules/Heading";
+import CtaBand from "../molecules/CtaBand/index.astro";
 import { PortableText } from "astro-portabletext";
 
 import Section from "../organisms/Section";
@@ -90,6 +91,8 @@ let baseUrl = (() => {
         </section>
     )
 }
+
+<CtaBand title="Want results like these?" />
 
 {
     nextProject?.seoSlug && (

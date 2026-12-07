@@ -56,11 +56,21 @@
     h3 {
         font-size: 14px;
     }
-    
+
     svg {
         width: 32px;
         height: 32px;
         bottom: 12px;
         right: 12px;
     }
+}
+
+/* Local placeholder when a project has no cover — replaces the dead
+   source.unsplash.com hotlink that shipped an empty alt. */
+.no_cover {
+    height: 100%;
+    width: 100%;
+    min-height: 200px;
+    border-radius: 16px;
+    background: #141414;
 }

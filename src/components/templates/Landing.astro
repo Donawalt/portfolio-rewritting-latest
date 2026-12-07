@@ -4,7 +4,7 @@ import Heading from "../molecules/Heading";
 import Section from "../organisms/Section";
 import Button from "../atoms/Button/index";
 import { SliceMachine } from "../utils/SliceMachine.astro";
-import { SITE, BOOKING_URI } from "@/config/site";
+import { SITE, BOOKING_URI, PRICE_FLOOR } from "@/config/site";
 const { type, title, subTitle, content, cover, comitments } = Astro.props;
 
 // console.log("Landing", content)
@@ -126,9 +126,10 @@ const { type, title, subTitle, content, cover, comitments } = Astro.props;
                 {SITE.availability}
             </p>
             <div>
-                <Button type="link" href={BOOKING_URI}>
+                <Button type="link" href={BOOKING_URI} data-umami-event="cta-book-a-call">
                     Get in Touch
                 </Button>
+                <p class="do_cta_note">{PRICE_FLOOR}</p>
             </div>
         </div>
     </section>
@@ -268,5 +269,11 @@ const { type, title, subTitle, content, cover, comitments } = Astro.props;
             flex-direction: column;
             gap: 32px;
         }
+    }
+    .do_cta_note {
+        margin-top: 16px;
+        font-family: 'Jost*';
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.55);
     }
 </style>

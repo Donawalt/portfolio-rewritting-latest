@@ -379,3 +379,21 @@
         }
     }
 }
+
+/* Persistent "Book a call" CTA — declared last so it wins specificity ties
+   against `.do_header a` and `.do_mobile_menu_open ... a`. */
+a.do_header_cta,
+.do_mobile_menu_open a.do_header_cta {
+    background: #ffffff;
+    color: #060606;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 300ms;
+    width: max-content;
+
+    &:hover {
+        background: cornflowerblue;
+        color: #060606;
+        filter: none;
+    }
+}

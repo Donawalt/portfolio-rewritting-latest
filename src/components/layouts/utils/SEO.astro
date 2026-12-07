@@ -1,5 +1,6 @@
 ---
 import defaultOgImage from '../../../assets/images/layout/og/defaultOgImage.jpg';
+import { SITE, TWITTER_HANDLE, THEME_COLOR } from "@/config/site";
 
 const {
   title,
@@ -34,7 +35,12 @@ const canonicalHref = canonicalUrl?.href;
     <meta charset="utf-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content={THEME_COLOR} />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} | Blog`} href={new URL('/rss.xml', Astro.site).href} />
+    <link rel="preload" href="/fonts/scilla-regular-webfont.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Jost-Light.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     {keywords && <meta name="keywords" content={keywords} />}
@@ -50,6 +56,8 @@ const canonicalHref = canonicalUrl?.href;
       <link rel="llms-full-txt" href={new URL('/llms-full.txt', Astro.site).href} />
       <link rel="alternate" type="text/markdown" href={new URL(`${Astro.url.pathname.replace(/\/$/, "")}/index.md`, Astro.site).href} />
       <link rel="describedby" href={new URL('/llms.txt', Astro.site).href} />
+      <link rel="alternate" hreflang="en" href={canonicalHref} />
+      <link rel="alternate" hreflang="x-default" href={canonicalHref} />
       </>
     )}
 
@@ -57,7 +65,9 @@ const canonicalHref = canonicalUrl?.href;
     <meta property="og:locale" content={locale} />
     <meta property="og:title" content={ogTitle ? ogTitle : title} />
     <meta property="og:description" content={ogDescription ? ogDescription : description} />
+    <meta property="og:site_name" content={SITE.name} />
     <meta property="og:image" content={new URL(ogImage || defaultOgImage.src, Astro.site).href} />
+    <meta property="og:image:alt" content={`${SITE.name} | ${SITE.role}`} />
     <meta property="og:type" content={ogType} />
 
     {ogType === 'article' && articlePublishedTime && (
@@ -75,6 +85,7 @@ const canonicalHref = canonicalUrl?.href;
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content={TWITTER_HANDLE} />
     <meta name="twitter:title" content={ogTitle ? ogTitle : title} />
     <meta name="twitter:description" content={ogDescription ? ogDescription : description} />
     <meta name="twitter:image" content={new URL(ogImage || defaultOgImage.src, Astro.site).href} />
@@ -87,9 +98,8 @@ const canonicalHref = canonicalUrl?.href;
       )
     }
 
-    {
-      process.env.ENV !== 'production' && (<script defer src="https://cloud.umami.is/script.js" data-website-id="52a4463b-58ba-4621-b9e4-f6b65d92c16b"></script>)
-    }
+    <!-- Analytics: was gated to non-production, so production had no tracking. Umami auto-collects data-umami-event clicks. -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="52a4463b-58ba-4621-b9e4-f6b65d92c16b"></script>
   </head>
   <slot/>
 </html>

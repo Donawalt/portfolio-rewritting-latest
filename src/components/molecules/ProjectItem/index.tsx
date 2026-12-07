@@ -29,9 +29,7 @@ const ProjectItem = ({ index, title, picture, link, variant = 'default' }: Proje
                     widthMobile={300}
                     heightMobile={500}
                     alt={picture.alt || `Preview of ${title}`} lazy={true} localSize={true}/>}
-                    {!picture && (<picture>
-                    <img src="https://source.unsplash.com/random/1920×1080" alt="" />
-                </picture>)}
+                    {!picture && <div className={Style.no_cover} aria-hidden="true" />}
             </div>
             <svg width="46" height="43" viewBox="0 0 46 43" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <g clip-path="url(#clip0_139_0)">

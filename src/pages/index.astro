@@ -7,7 +7,7 @@ import Text from "@/components/atoms/Text/index.";
 
 import HomeStyles from "./index.module.scss";
 
-import { SITE, BOOKING_URI, BOOKING_SUBJECT, canonical, pageTitle, personWebsiteGraph } from "@/config/site";
+import { SITE, BOOKING_URI, BOOKING_SUBJECT, HOME_DESCRIPTION, PRICE_FLOOR, canonical, pageTitle, personWebsiteGraph } from "@/config/site";
 
 import OG_IMAGE from "@/assets/images/layout/og/OG_IMAGE_HOME.jpg";
 
@@ -55,7 +55,7 @@ const homeJsonLd = {
 
 ---
 
-<SEO lang="en" title={pageTitle()} description={SITE.statement} ogImage={OG_IMAGE.src} canonical={canonical()} jsonLd={homeJsonLd}>
+<SEO lang="en" title={pageTitle()} description={HOME_DESCRIPTION} ogImage={OG_IMAGE.src} canonical={canonical()} jsonLd={homeJsonLd}>
 	<Layout>
 		<main class={HomeStyles.home_page}>
 			<header class={HomeStyles.hero} data-hero>
@@ -73,7 +73,7 @@ const homeJsonLd = {
 				</p>
 				<div class={HomeStyles.cta_group}>
 					<Button type="link" href="/projects">View Projects</Button>
-					<Button type="link" href="mailto:contact@donaelwalter.com">Get in Touch</Button>
+					<Button type="link" href={BOOKING_URI} data-umami-event="cta-book-a-call">Get in Touch</Button>
 				</div>
 			</header>
 
@@ -129,7 +129,7 @@ const homeJsonLd = {
 						{SITE.availability}
 					</p>
 					<div>
-						<Button type="link" href={BOOKING_URI}>
+						<Button type="link" href={BOOKING_URI} data-umami-event="cta-book-a-call">
 							Get in Touch
 						</Button>
 					</div>

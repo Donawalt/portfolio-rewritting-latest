@@ -1,5 +1,10 @@
 export const SITE_URL = "https://www.donaelwalter.com";
 
+export const TWITTER_HANDLE = "@donawalt_w";
+export const THEME_COLOR = "#060606";
+export const HOME_DESCRIPTION =
+  "Design engineer & creative developer. Astro, Next.js, WebGL, design systems. Brand-to-code for startups, agencies & premium brands. From $5,000.";
+
 export const SOCIALS = [
   {
     name: "LinkedIn",
@@ -69,7 +74,18 @@ export const SITE = {
       description: "Launching, measuring, and iterating on the results.",
     },
   ],
-  aiBots: ["GPTBot", "PerplexityBot", "ClaudeBot", "Google-Extended", "CCBot"],
+  aiBots: [
+    "GPTBot",
+    "PerplexityBot",
+    "ClaudeBot",
+    "Google-Extended",
+    "CCBot",
+    "Applebot-Extended",
+    "Meta-ExternalAgent",
+    "OAI-SearchBot",
+    "Perplexity-User",
+    "Bytespider",
+  ],
   officialPages: [
     { name: "Home", path: "/" },
     { name: "Projects", path: "/projects" },
@@ -169,7 +185,27 @@ export const canonical = (path = "") =>
   path ? `${SITE_URL}/${path.replace(/^\//, "")}` : `${SITE_URL}/`;
 
 export const BOOKING_SUBJECT = "Book a call";
-export const BOOKING_URI = `mailto:${SITE.email}?subject=${encodeURIComponent(BOOKING_SUBJECT)}`;
+
+// Prefilled qualifier questions so even mailto leads arrive with budget /
+// timeline / decision-maker context instead of a bare "hello".
+export const BOOKING_BODY = [
+  "Hi Donaël,",
+  "",
+  "I'd like to discuss a project with you.",
+  "",
+  "Budget range: ",
+  "Timeline: ",
+  "Are you the decision-maker? ",
+  "Project / current site URL: ",
+].join("\n");
+
+export const bookingUri = (subject: string = BOOKING_SUBJECT) =>
+  `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(BOOKING_BODY)}`;
+
+export const BOOKING_URI = bookingUri();
+
+// Human-visible price floor — the $5k–$25k band previously lived only in JSON-LD.
+export const PRICE_FLOOR = "Projects start at $5,000. Audits from $2,500.";
 
 export const pageTitle = (title?: string) => {
   if (!title) return `${SITE.name} — ${SITE.role}`;
@@ -184,6 +220,10 @@ export const personWebsiteGraph = () => [
     name: SITE.name,
     url: SITE_URL,
     jobTitle: SITE.jobTitle,
+    description: SITE.bio,
+    image: `${SITE_URL}/images/portrait.webp`,
+    email: SITE.email,
+    award: SITE.award,
     address: SITE.address,
     knowsAbout: SITE.knowsAbout,
     knowsLanguage: SITE.knowsLanguage,

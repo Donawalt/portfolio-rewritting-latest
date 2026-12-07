@@ -6,6 +6,7 @@ import SEO from "../../components/layouts/utils/SEO.astro";
 import Heading from '../../components/molecules/Heading';
 
 import ProjectList from '../../components/molecules/ProjectList'
+import CtaBand from '../../components/molecules/CtaBand/index.astro'
 import OG_IMAGE from "@/assets/images/layout/og/OG_IMAGE_LISTING_PROJECTS.jpg";
 
 import { canonical, pageTitle, personWebsiteGraph } from "@/config/site";
@@ -37,6 +38,7 @@ const projectsJsonLd = {
             <p slot="subtitle">An overview of what I make/do</p>
         </Heading>
         <ProjectList projects={allProjects} client:load/>
+        <CtaBand title="Like what you see?" text="Tell me what you're building." />
 	</Layout>
 </SEO>
 

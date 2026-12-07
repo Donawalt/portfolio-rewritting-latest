@@ -93,7 +93,20 @@
     display: flex;
     gap: 16px;
     flex-wrap: wrap;
-    
+
+    @include mq(tablet, max){
+        grid-column: 1 / 3;
+    }
+}
+
+.cta_note {
+    grid-column: 2 / 5;
+    font-family: 'Jost*';
+    font-weight: 300;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    margin: -16px 0 0;
+
     @include mq(tablet, max){
         grid-column: 1 / 3;
     }
