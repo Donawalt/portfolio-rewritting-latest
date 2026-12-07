@@ -10,6 +10,8 @@
     "validate:llms-pages": "node scripts/validate-llms.mjs --pages",
     "validate:alt": "node scripts/check-image-alt.mjs",
     "preview": "astro preview",
+    "deploy": "npm run build && wrangler pages deploy dist --commit-dirty=true",
+    "deploy:preview": "npm run build && wrangler pages deploy dist --branch=preview --commit-dirty=true",
     "astro": "astro"
   },
   "dependencies": {

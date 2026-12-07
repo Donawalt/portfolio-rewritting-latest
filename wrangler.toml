@@ -1,0 +1,6 @@
+# Cloudflare Pages configuration for direct (non-git) deploys.
+# Secrets are NOT stored here — they live in `.dev.vars` locally (gitignored)
+# and in the Pages project dashboard settings (Environment variables).
+name = "portfolio-rewritting-latest"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
