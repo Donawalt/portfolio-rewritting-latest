@@ -13,11 +13,30 @@ import OG_IMAGE from "@/assets/images/layout/og/OG_IMAGE_HOME.jpg";
 
 import { getProjects } from "../assets/scripts/utils/api/data";
 
-const allProjects = await getProjects();
+const allProjects = await getProjects(); // most recent first (sortProjects in data.js)
 
-const mainProjects = allProjects
-  .filter((p: { category: string; }) => p.category === 'design' || p.category === 'development')
-  .slice(0, 9);
+// Showcase a mix of design & development projects: most recent first within
+// each category, alternating disciplines so the home page never leads with a
+// single one. Only projects with actual case-study content are eligible.
+const showcaseCategories = ['design', 'development'];
+const pools: Record<string, any[]> = Object.fromEntries(
+  showcaseCategories.map((cat) => [
+    cat,
+    allProjects.filter(
+      (p: { category: string; content?: any[]; }) =>
+        p.category === cat && Array.isArray(p.content) && p.content.length > 0
+    ),
+  ])
+);
+const mainProjects: any[] = [];
+let turn =
+  allProjects.find((p: { category: string; }) => showcaseCategories.includes(p?.category))
+    ?.category ?? 'design';
+while (mainProjects.length < 9 && (pools.design.length > 0 || pools.development.length > 0)) {
+  const next = pools[turn].shift();
+  if (next) mainProjects.push(next);
+  turn = turn === 'design' ? 'development' : 'design';
+}
 
 const homeJsonLd = {
   "@context": "https://schema.org",
