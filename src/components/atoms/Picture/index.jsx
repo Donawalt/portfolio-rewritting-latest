@@ -292,8 +292,8 @@ const Picture = (props) => {
           src={undefined}
           data-src={imgs?.desktop?.jpeg[0]}
           alt={alt}
-          width={widthDesktop}
-          height={heightDesktop}
+          width={originalDimension ? originalDimension.width : widthDesktop}
+          height={originalDimension ? originalDimension.height : heightDesktop}
           sizes={sizes}
           decoding={decoding}
         />
@@ -348,8 +348,8 @@ const Picture = (props) => {
             <img
               src={imgs?.desktop?.jpeg[0]}
               alt={alt}
-              width={widthDesktop}
-              height={heightDesktop}
+              width={originalDimension ? originalDimension.width : widthDesktop}
+              height={originalDimension ? originalDimension.height : heightDesktop}
               sizes={sizes}
               decoding={decoding}
             />

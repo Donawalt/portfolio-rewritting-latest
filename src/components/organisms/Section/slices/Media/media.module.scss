@@ -123,8 +123,13 @@
   padding: 90px 209px;
   display: flex;
   column-gap: 16px;
-  li{list-style: none};
+  li{
+    list-style: none;
+    flex: 1 1 0;
+    min-width: 0;
+  };
   picture{
+    width: 100%;
     margin: auto;
     border-radius: 16px;
     overflow: hidden;
@@ -141,6 +146,10 @@
   column-gap: 100px;
   padding: 90px 128px;
   picture{
+    // Definite width so the inline aspect-ratio reserves the full box before
+    // the lazy image loads (margin: auto alone makes the grid item
+    // shrink-to-fit, which collapses until the image has intrinsic size).
+    width: 100%;
     margin: auto;
     border-radius: 16px;
     overflow: hidden;
